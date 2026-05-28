@@ -27,4 +27,4 @@ Each skill maintains its own CHANGELOG.md. Bump the version when meaningful beha
 
 ## License
 
-MIT (or whatever the owner prefers; update this line when set).
+MIT
