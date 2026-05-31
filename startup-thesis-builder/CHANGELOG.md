@@ -2,6 +2,18 @@
 
 Track changes to this skill here. Re-zip and re-upload to Claude.ai after each meaningful change.
 
+## v1.2: May 2026
+
+### What changed
+- Added a new pitfall pattern, "A funded competitor enters: validate-but-not-occupy," to references/pitfalls.md
+- Promoted the Governor concept in the example strategy doc: the product architecture now centers on a Governor (edge model, rule-based + ML) that projects scoped memory slices per agent, rather than a flat three-layer diagram
+- Updated the example's competitive landscape to put funded sync products (Memory Store, YC P26) in the broad-access-sync quadrant, distinct from our governance-first slot
+- Sharpened the negation list and risk #1 in the example to name the funded competitor directly
+
+### Why
+- A real funded competitor (Memory Store) launched into the cross-tool memory space. Working through how to respond produced a reusable pattern worth encoding: a funded entrant usually validates the market and occupies one slice, so the move is to position against them, not to panic
+- The architecture conversation with a collaborator sharpened the product story: the Governor is the defensible centerpiece, not one of three equal layers. The skill's example now reflects that
+
 ## v1.1: May 2026
 
 ### What changed

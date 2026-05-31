@@ -141,3 +141,19 @@ These are pattern-matched failures. When stress-testing an idea in phase 2, scan
 **Tell:** If the founder can't name the *system-level* defensibility, distribution, network effects, data flywheel, switching costs, regulatory moat, vendor neutrality, governance primitives, the idea is a feature.
 
 **What to do:** Push hard. "What stops the incumbent from shipping this in 90 days?" If the answer is "nothing," it's a feature.
+
+---
+
+## A funded competitor enters: validate-but-not-occupy
+
+**Pattern:** Mid-exploration, a well-funded startup (often YC-backed) launches into the same broad space. The founder panics that the idea is dead.
+
+**Why it's usually not fatal, and sometimes good:** A funded competitor in the *broad* category often validates the market while occupying only one slice of it. The two questions that matter:
+- Are they targeting the *same persona* (your specific wedge) or an adjacent one (e.g., teams vs. solo operators)?
+- Are they building the *same defensible primitive* (e.g., governance) or just the commodity layer (e.g., sync)?
+
+If they're sync-first and you're governance-first, they've proven demand and handed you a foil to position against. If they're attacking your exact wedge with your exact primitive, that's serious and you need a sharper differentiator or a new wedge.
+
+**Example:** Memory Store (YC P26) launched cross-tool memory in 2026. Cloud-hosted, team-first, broad read access, no per-agent governance. For a governance-first, user-owned thesis this validated the category and clarified the negation ("we are not a cloud sync product"), while revealing a gap they left open: small teams that need governance the sync products don't provide.
+
+**What to do:** Don't panic. Run the two questions. Then update three things in the doc: the competitive landscape (place them in their actual slot), the "what we are not" negation (name them), and risk #1 (name them as a near-term funded competitor, mitigation being your differentiated position). Treat their funding as a why-now signal, evidence the market is real.

@@ -225,11 +225,11 @@ footer{margin-top:88px;padding-top:22px;border-top:1.5px solid var(--ink);font-f
   <div class="tldr">
     <p>Every serious AI user now runs several specialized tools per project. Claude for reasoning, ChatGPT for some workflows, Gemini for image work, openclaw or similar for agents, plus a markdown vault, a video tool, a research agent. None of these tools share context with each other. As competitors, they have no reason to. The operator becomes the connective tissue, copy-pasting context by hand, every day, on every project.</p>
 
-    <p>Three things changed in the last eighteen months that make a horizontal context layer possible now where it wasn't before. MCP became a real cross-vendor protocol. Local small models made operator-owned storage credible. And every major lab shipped a vendor-locked memory feature, which produced an audience that has felt the friction firsthand.</p>
+    <p>Three things changed in the last eighteen months that make a horizontal context layer possible now where it wasn't before. MCP became a real cross-vendor protocol. Local small models made operator-owned storage credible. And every major lab shipped a vendor-locked memory feature, which produced an audience that has felt the friction firsthand. A fourth signal arrived in 2026: a YC-backed startup, Memory Store, launched into exactly this space. The market is forming, and other people can see it too.</p>
 
-    <p>We are not a developer memory API. That market is taken. We are not a workflow orchestrator. We are not a personal-data broker, which has a fifteen-year graveyard behind it. We are the substrate that sits across competing AI tools, owned by the user, governed by them, written into and read from by every agent they touch. The defensibility is in two things the labs cannot or will not build: vendor-neutral position and real governance primitives.</p>
+    <p>We are not a developer memory API. That market is taken. We are not a workflow orchestrator. We are not a cloud-hosted shared-memory product like Memory Store or OpenMemory, which give broad read access and ask the user to trust the host. We are not a personal-data broker, which has a fifteen-year graveyard behind it. We are the substrate that sits across competing AI tools, owned by the user, with a Governor that decides what each agent may read and write. The defensibility is in two things the labs and the sync products cannot or will not build: a vendor-neutral position, and a governance layer with real per-agent scoping and provenance.</p>
 
-    <p>The strategic question this brief answers is not whether the pain is real. It is, and the evidence is in money already changing hands on freelance marketplaces every day. The question is whether the audience will pay for <em>governance</em>, which is defensible, or merely <em>sync</em>, which the labs are commoditizing for free. The crawl phase of our plan forces that answer cheaply, before any real capital commits.</p>
+    <p>The strategic question this brief answers is not whether the pain is real. It is, and the evidence is in money already changing hands on freelance marketplaces every day, and in a YC team racing at the same opportunity. The question is whether the audience will pay for <em>governance</em>, which is defensible, or merely <em>sync</em>, which the labs and the funded sync startups are already commoditizing. The crawl phase of our plan forces that answer cheaply, before any real capital commits.</p>
   </div>
 
   <p class="lede"><span class="drop">A</span>nd there is a second thesis underneath the first one, which the rest of this document develops carefully. The same governance primitives that make this product valuable to the operator are exactly what large enterprises need but currently have no product for. That is the venture-scale path. We get there by winning the operator first.</p>
@@ -429,51 +429,75 @@ footer{margin-top:88px;padding-top:22px;border-top:1.5px solid var(--ink);font-f
 
   <p>This is a two-stage company. Stage one is the operator wedge, the venture-defensible path we have the founder-fit and unfair advantage to start. Stage two is enterprise governance, where the venture-scale outcome lives. Both stages share the same product core. That's what makes the path coherent rather than a pivot.</p>
 
+  <p>Memory Store's launch sharpens the bridge between the two stages. They went straight at the team market, shared institutional memory with broad access and no governance. That leaves a specific opening between the solo operator and the large enterprise: the small team that needs governance the cloud sync products don't provide. A five-person law firm, a healthcare consultancy, a financial advisor. These buyers feel the "who can see what" problem acutely and can't wait for a SOC 2 enterprise rollout. They are the stepping stone from operator to enterprise, and the sync-first competitors are not serving them.</p>
+
   <h2 data-num="07">What we're building</h2>
-  <p>Three layers. Sold to the operator now, repackaged for enterprise later. The architecture below is the same in both cases.</p>
+  <p>The store and the retrieval layer feed a Governor, an edge model that decides what each agent may read and write and projects a scoped slice of the master memory to each one. The Governor is the centerpiece. It is the part that is hard to copy and the part that carries into the enterprise story. Sold to the operator now, repackaged for enterprise later, the architecture is the same in both cases.</p>
 
   <div class="figure">
-    <div class="figure-cap">Figure 2 · The product</div>
+    <div class="figure-cap">Figure 2 · The product, with the Governor at the center</div>
     <div class="figure-frame">
-      <svg class="figure-svg" viewBox="0 0 860 380" role="img" aria-label="Three-layer architecture: store, retrieval router, governance">
+      <svg class="figure-svg" viewBox="0 0 860 470" role="img" aria-label="Architecture: store and retrieval feed a Governor that projects scoped memory slices to each agent">
         <defs>
           <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
             <path d="M2 1L8 5L2 9" fill="none" stroke="#16140f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
           </marker>
+          <marker id="ph2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M2 1L8 5L2 9" fill="none" stroke="#5d3a52" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
         </defs>
 
-        <rect x="60" y="40" width="220" height="120" rx="6" fill="#ece5d4" stroke="#16140f" stroke-width="1.5"/>
-        <text x="170" y="68" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#8a3420" font-weight="500">LAYER 01</text>
-        <text x="170" y="98" text-anchor="middle" font-family="Fraunces,serif" font-weight="600" font-size="19" fill="#16140f">Store</text>
-        <text x="170" y="122" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">markdown-native</text>
-        <text x="170" y="140" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">user-owned · local-first</text>
+        <text x="20" y="26" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#8a3420" font-weight="500">USER-OWNED MEMORY (M0)</text>
 
-        <rect x="320" y="40" width="220" height="120" rx="6" fill="#ece5d4" stroke="#16140f" stroke-width="1.5"/>
-        <text x="430" y="68" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#8a3420" font-weight="500">LAYER 02</text>
-        <text x="430" y="98" text-anchor="middle" font-family="Fraunces,serif" font-weight="600" font-size="19" fill="#16140f">Retrieval router</text>
-        <text x="430" y="122" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">MCP-native</text>
-        <text x="430" y="140" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">slices, not whole files</text>
+        <rect x="60" y="40" width="320" height="104" rx="6" fill="#ece5d4" stroke="#16140f" stroke-width="1.5"/>
+        <text x="220" y="66" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#8a3420" font-weight="500">STORE</text>
+        <text x="220" y="92" text-anchor="middle" font-family="Fraunces,serif" font-weight="600" font-size="18" fill="#16140f">Markdown + vector index</text>
+        <text x="220" y="116" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">user-owned, local-first,</text>
+        <text x="220" y="133" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">notes, docs, meeting captures</text>
 
-        <rect x="580" y="40" width="220" height="120" rx="6" fill="#5d3a52" stroke="#3a2334" stroke-width="1.5"/>
-        <text x="690" y="68" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#e8d6e0" font-weight="500">LAYER 03</text>
-        <text x="690" y="98" text-anchor="middle" font-family="Fraunces,serif" font-weight="600" font-size="19" fill="#f4efe4">Governance</text>
-        <text x="690" y="122" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#e8d6e0">per-tool permissions</text>
-        <text x="690" y="140" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#e8d6e0">append-only · signed</text>
+        <rect x="420" y="40" width="320" height="104" rx="6" fill="#ece5d4" stroke="#16140f" stroke-width="1.5"/>
+        <text x="580" y="66" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#8a3420" font-weight="500">RETRIEVAL</text>
+        <text x="580" y="92" text-anchor="middle" font-family="Fraunces,serif" font-weight="600" font-size="18" fill="#16140f">RAG layer</text>
+        <text x="580" y="116" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">returns the right slice,</text>
+        <text x="580" y="133" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">not whole files</text>
 
-        <line x1="280" y1="100" x2="320" y2="100" stroke="#16140f" stroke-width="1.5" marker-end="url(#ah)"/>
-        <line x1="540" y1="100" x2="580" y2="100" stroke="#16140f" stroke-width="1.5" marker-end="url(#ah)"/>
+        <line x1="220" y1="144" x2="380" y2="196" stroke="#16140f" stroke-width="1.5" marker-end="url(#ah)"/>
+        <line x1="580" y1="144" x2="480" y2="196" stroke="#16140f" stroke-width="1.5" marker-end="url(#ah)"/>
 
-        <rect x="60" y="220" width="740" height="80" rx="6" fill="#5a6b3f" stroke="#3f4d2c" stroke-width="1.5"/>
-        <text x="430" y="248" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#f4efe4" opacity="0.85" font-weight="500">CONSUMED BY</text>
-        <text x="430" y="278" text-anchor="middle" font-family="Newsreader,serif" font-size="17" font-style="italic" fill="#f4efe4">Claude · ChatGPT · Gemini · openclaw · any MCP-capable agent</text>
+        <rect x="250" y="200" width="360" height="92" rx="8" fill="#5d3a52" stroke="#3a2334" stroke-width="2"/>
+        <text x="430" y="228" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#f0deb8" font-weight="500">THE GOVERNOR · EDGE MODEL</text>
+        <text x="430" y="254" text-anchor="middle" font-family="Fraunces,serif" font-weight="600" font-size="20" fill="#f4efe4">Decides read / write per agent</text>
+        <text x="430" y="278" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#e8d6e0">rule-based + ML · signed provenance · projects scoped slices</text>
 
-        <line x1="170" y1="160" x2="200" y2="218" stroke="#5a6b3f" stroke-width="1.2" stroke-dasharray="3 4"/>
-        <line x1="430" y1="160" x2="430" y2="218" stroke="#5a6b3f" stroke-width="1.2" stroke-dasharray="3 4"/>
-        <line x1="690" y1="160" x2="660" y2="218" stroke="#5a6b3f" stroke-width="1.2" stroke-dasharray="3 4"/>
+        <line x1="340" y1="292" x2="180" y2="350" stroke="#5d3a52" stroke-width="1.5" marker-end="url(#ph2)"/>
+        <line x1="400" y1="292" x2="360" y2="350" stroke="#5d3a52" stroke-width="1.5" marker-end="url(#ph2)"/>
+        <line x1="460" y1="292" x2="500" y2="350" stroke="#5d3a52" stroke-width="1.5" marker-end="url(#ph2)"/>
+        <line x1="520" y1="292" x2="680" y2="350" stroke="#5d3a52" stroke-width="1.5" marker-end="url(#ph2)"/>
 
-        <text x="430" y="338" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="14" fill="#5c574a">Layer 3 is highlighted because it's the defensible part, and the bridge to the enterprise story.</text>
+        <text x="625" y="324" font-family="JetBrains Mono,monospace" font-size="10" fill="#5d3a52">scoped slice per agent</text>
+
+        <g font-family="JetBrains Mono,monospace" font-size="12" font-weight="500">
+          <rect x="60" y="354" width="170" height="52" rx="6" fill="#dbe2c8" stroke="#3f4d2c" stroke-width="1.5"/>
+          <text x="145" y="376" text-anchor="middle" fill="#3f4d2c">Claude (M1)</text>
+          <text x="145" y="393" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="11" font-weight="400" fill="#5c574a">work + projects</text>
+
+          <rect x="245" y="354" width="170" height="52" rx="6" fill="#dbe2c8" stroke="#3f4d2c" stroke-width="1.5"/>
+          <text x="330" y="376" text-anchor="middle" fill="#3f4d2c">ChatGPT (M2)</text>
+          <text x="330" y="393" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="11" font-weight="400" fill="#5c574a">casual only</text>
+
+          <rect x="430" y="354" width="170" height="52" rx="6" fill="#dbe2c8" stroke="#3f4d2c" stroke-width="1.5"/>
+          <text x="515" y="376" text-anchor="middle" fill="#3f4d2c">Travel agent (M3)</text>
+          <text x="515" y="393" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="11" font-weight="400" fill="#5c574a">trips + prefs</text>
+
+          <rect x="615" y="354" width="170" height="52" rx="6" fill="#dbe2c8" stroke="#3f4d2c" stroke-width="1.5"/>
+          <text x="700" y="376" text-anchor="middle" fill="#3f4d2c">Tax agent (Mn)</text>
+          <text x="700" y="393" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="11" font-weight="400" fill="#5c574a">finance scope</text>
+        </g>
+
+        <text x="430" y="440" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="14" fill="#5c574a">The private zone (health, finances) is never projected to any cloud agent. The Governor enforces that boundary.</text>
       </svg>
     </div>
+    <p class="figure-note">The Governor is rendered in plum because it's the centerpiece, the defensible primitive, and the bridge to the enterprise story. The store and retrieval are necessary plumbing. The Governor is the company.</p>
   </div>
 
   <h2 data-num="08">Where we sit on the <em>map</em></h2>
@@ -494,13 +518,13 @@ footer{margin-top:88px;padding-top:22px;border-top:1.5px solid var(--ink);font-f
         <text x="80" y="178" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">A different buyer entirely.</text>
         <text x="80" y="200" font-family="JetBrains Mono,monospace" font-size="11" fill="#8a3420" font-weight="500">↳ NOT US</text>
 
-        <text x="460" y="60" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#5c574a" font-weight="500">VENDOR-LOCKED · ABSORPTION RISK</text>
+        <text x="460" y="60" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#5c574a" font-weight="500">BROAD-ACCESS SYNC · ABSORPTION RISK</text>
         <rect x="460" y="80" width="340" height="130" rx="6" fill="#ece5d4" stroke="#16140f" stroke-width="1.5"/>
-        <text x="480" y="110" font-family="Fraunces,serif" font-weight="600" font-size="18" fill="#16140f">Native memory in labs</text>
-        <text x="480" y="135" font-family="JetBrains Mono,monospace" font-size="12" fill="#5c574a">ChatGPT · Claude · Gemini</text>
-        <text x="480" y="160" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">Single-vendor by design.</text>
-        <text x="480" y="178" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">Can't sit across competitors.</text>
-        <text x="480" y="200" font-family="JetBrains Mono,monospace" font-size="11" fill="#8a3420" font-weight="500">↳ NOT US (but a threat)</text>
+        <text x="480" y="108" font-family="Fraunces,serif" font-weight="600" font-size="18" fill="#16140f">Native + funded sync</text>
+        <text x="480" y="132" font-family="JetBrains Mono,monospace" font-size="11" fill="#5c574a">Lab memory · Memory Store (YC)</text>
+        <text x="480" y="156" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">Cloud-hosted, broad read access,</text>
+        <text x="480" y="174" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">trust the host. No per-agent scoping.</text>
+        <text x="480" y="200" font-family="JetBrains Mono,monospace" font-size="11" fill="#8a3420" font-weight="500">↳ NOT US (the real threat)</text>
 
         <text x="60" y="252" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#5c574a" font-weight="500">ORCHESTRATION · DIFFERENT SURFACE</text>
         <rect x="60" y="272" width="340" height="130" rx="6" fill="#ece5d4" stroke="#16140f" stroke-width="1.5"/>
@@ -512,14 +536,14 @@ footer{margin-top:88px;padding-top:22px;border-top:1.5px solid var(--ink);font-f
 
         <text x="460" y="252" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#3f4d2c" font-weight="500">OPERATOR-OWNED · GOVERNANCE-FIRST</text>
         <rect x="460" y="272" width="340" height="130" rx="6" fill="#5a6b3f" stroke="#3f4d2c" stroke-width="1.5"/>
-        <text x="480" y="302" font-family="Fraunces,serif" font-weight="600" font-size="18" fill="#f4efe4">The Context Layer</text>
-        <text x="480" y="327" font-family="JetBrains Mono,monospace" font-size="12" fill="#f4efe4" opacity="0.85">partial: OpenMemory · MemoryPlugin · Plurality</text>
-        <text x="480" y="352" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#f4efe4" opacity="0.9">Neutral across vendors. Governance</text>
-        <text x="480" y="370" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#f4efe4" opacity="0.9">the labs won't build.</text>
+        <text x="480" y="300" font-family="Fraunces,serif" font-weight="600" font-size="18" fill="#f4efe4">The Context Layer</text>
+        <text x="480" y="325" font-family="JetBrains Mono,monospace" font-size="11" fill="#f4efe4" opacity="0.85">a Governor, not a sync engine</text>
+        <text x="480" y="350" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#f4efe4" opacity="0.9">User-owned. Per-agent scoping and</text>
+        <text x="480" y="368" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#f4efe4" opacity="0.9">provenance the sync products skip.</text>
         <text x="480" y="392" font-family="JetBrains Mono,monospace" font-size="11" fill="#f0deb8" font-weight="500">↳ THE OPENING</text>
       </svg>
     </div>
-    <p class="figure-note">The labs structurally can't occupy the bottom-right quadrant because they want more access to operator data, not scoped restrictions on it. The orchestrators don't own memory. The infrastructure players sell to developers. The slot is open because the incentives of everyone else say it should be.</p>
+    <p class="figure-note">Memory Store and the labs sit in the top-right: cloud-hosted, broad-access sync. They've proven the market is real and skipped the governance layer entirely. We sit in the bottom-right, the only quadrant where memory is user-owned and access is scoped per agent. That's the slot the others' incentives keep them out of.</p>
   </div>
 
   <h2 data-num="09">What could kill this</h2>
@@ -529,10 +553,10 @@ footer{margin-top:88px;padding-top:22px;border-top:1.5px solid var(--ink);font-f
     <tr><th>#</th><th>Risk</th><th>Likely</th><th>Fatal</th><th>Mitigation and kill criterion</th></tr>
     <tr>
       <td class="num">1</td>
-      <td><strong>Platform absorption.</strong> One of the labs ships a free cross-AI memory tier with real per-tool scoping. Anthropic already shipped a free import feature in March 2026.</td>
+      <td><strong>Platform absorption and funded sync competitors.</strong> A lab ships free cross-AI memory with scoping, or a funded startup wins the sync market first. Anthropic shipped free import in March 2026. Memory Store (YC P26) launched cross-tool memory in 2026 with real traction.</td>
       <td><span class="sev sev-h">High</span></td>
       <td><span class="sev sev-x">Exist.</span></td>
-      <td>We sit deliberately across competing vendors because no single lab will. If a lab ships true cross-vendor governance, we pivot harder into enterprise where governance is a compliance product.</td>
+      <td>We don't compete on sync, which is what they all do. We compete on the Governor: user-owned, per-agent scoping, provenance. Memory Store is cloud-hosted broad-access with no governance layer, so it's a foil, not a substitute. If a lab or sync player ships true per-agent governance, we pivot harder into enterprise.</td>
     </tr>
     <tr>
       <td class="num">2</td>
@@ -694,6 +718,7 @@ footer{margin-top:88px;padding-top:22px;border-top:1.5px solid var(--ink);font-f
     <tr><td>Anthropic Memory Import</td><td>Anthropic's one-time import of memory from ChatGPT or Gemini into Claude. Free, manual, not live.</td><td><a href="https://claude.com">claude.com</a></td></tr>
     <tr><td>OpenMemory (by Mem0)</td><td>Free open-source Chrome extension that auto-injects memory across ChatGPT, Claude, Perplexity.</td><td><a href="https://mem0.ai">mem0.ai</a></td></tr>
     <tr><td>MemoryPlugin</td><td>Paid ($9.99/mo) cross-AI memory browser extension covering around six AI platforms.</td><td><a href="https://www.memoryplugin.com">memoryplugin.com</a></td></tr>
+    <tr><td>Memory Store (YC P26)</td><td>YC-backed shared memory for teams and agents. Syncs from Slack, Granola, Fathom, Gmail, Claude, Codex via MCP. Cloud-hosted, team-first positioning, free individual tier. No per-agent governance or user-owned local storage.</td><td><a href="https://memory.store">memory.store</a></td></tr>
     <tr><td>AI Context Flow (Plurality)</td><td>Universal memory browser extension and dashboard with MCP support.</td><td><a href="https://plurality.network">plurality.network</a></td></tr>
   </table>
 
@@ -772,6 +797,7 @@ footer{margin-top:88px;padding-top:22px;border-top:1.5px solid var(--ink);font-f
     <li><strong>Rewind and Limitless acquisition.</strong> "Rewind Mac app shutting down following Meta acquisition." 9to5Mac, Dec 5, 2025. <a href="https://9to5mac.com/2025/12/05/rewind-limitless-meta-acquisition/">9to5mac.com</a>. Confirmed shutdown date Dec 19, 2025.</li>
     <li><strong>Upwork n8n freelancer rates.</strong> Upwork n8n expert directory, May 2026. <a href="https://www.upwork.com/hire/n8n-experts/">upwork.com/hire/n8n-experts</a>. Median rate around $35/hour, range $20-$60/hour. Confirmed via the directory's public-facing rate guidance.</li>
     <li><strong>Upwork AI workflow automation job posts.</strong> Sample of active job posts citing n8n, Claude, OpenAI, multi-tool integration. Specific jobs linked in Appendix B. Searches performed on upwork.com in May 2026 using terms "n8n AI automation," "agentic workflow," "Claude automation."</li>
+    <li><strong>Memory Store.</strong> Company site at <a href="https://memory.store">memory.store</a>, "One shared memory for your teammates, and agents." YC P26 batch, Launch YC page confirms "shared memory for your company, people and agents." MCP-native, integrates with Claude, ChatGPT, Cursor, Slack, Raycast, Linear, Granola, Fathom, OpenCode. Team-first positioning with a free individual tier. Reviewed May 2026.</li>
   </ol>
 
   <footer>
