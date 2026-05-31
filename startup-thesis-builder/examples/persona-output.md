@@ -1,67 +1,48 @@
-# Example: persona output for "the multi-tool AI operator"
+# Example: persona output for "the high-volume job applicant"
 
-This is what a phase-1 persona profile should look like. It's the customer-as-a-working-pattern, not a demographic.
+This is what a phase-1 persona profile should look like. The customer is a working pattern, not a demographic.
 
 ---
 
-## The multi-tool operator
+## The high-volume applicant
 
-A new working pattern, not a demographic. Two qualifiers anchor the persona:
+Two qualifiers anchor the persona:
 
-1. The operator routinely uses **more than one AI vendor** in the same project
-2. Their work **degrades visibly** when context gets lost
+1. They apply to **many roles** in a single job search (dozens, sometimes 100+)
+2. Those roles run through **ATS filters**, so keyword and structure matching decides the first cut
 
-These two conditions separate the operator from the casual AI user.
+These two conditions separate the high-volume applicant from the casual job seeker who updates a resume once a year.
 
 ### Profile
 
 | Attribute | Description |
 |---|---|
-| Who | Solo builders, creators, indie hackers, technical PMs, AI-forward consultants |
-| Stack | Reasoning AI · image AI · video AI · research agent · workflow tool · markdown vault |
-| Tools per project | 4–6 specialized AI tools |
-| Current AI spend | ~$100–300/month per operator across subscriptions *(bottom-up estimate, to be tightened in validation)* |
-| Where they congregate | r/ObsidianMD, r/ClaudeAI, r/LocalLLaMA, r/n8n, "build in public" Twitter, openclaw community |
-| What they value | Speed, control, portability across vendors, freedom from lock-in |
-| Current workarounds | Obsidian + Git as makeshift memory; n8n or custom Python scripts as makeshift orchestration |
+| Who | Active job switchers, new grads, career changers, laid-off tech workers, bootcamp grads |
+| Behavior | 20 to 100+ applications in one search, each ideally tailored |
+| Has already | A LinkedIn profile, an outdated resume, sometimes a GitHub or portfolio |
+| Pays today | $100-400 to a freelance writer per resume, or $10-30/mo for a builder |
+| Where they congregate | r/jobs, r/resumes, r/cscareerquestions, r/layoffs, LinkedIn job-seeker groups |
+| Acute trigger | A layoff, a visa clock, a graduation, or a long stretch of silent rejections |
 
-### Pain rating: 8/10
+### Pain rating: 8/10 at the trigger moment
 
-This is top-of-mind pain, not agreeable pain. Evidence:
+This is top-of-mind pain, not agreeable pain, but only at specific moments. Evidence:
 
-- Reddit threads with hundreds of upvotes about copy-pasting context between AI tools (r/ClaudeAI, r/ChatGPTPro)
-- Active hacking, operators have built personal workflows combining Obsidian, Git, and openclaw to act as a memory layer because nothing turnkey exists
-- Daily friction tied to revenue (creators paying for AI tools and losing time to re-prompting)
-- Vocal frustration after the ChatGPT Feb 2025 memory wipe
+- Active job seekers pay freelance writers $100-400 per resume (proven behavioral demand)
+- A dozen funded builders monetize at $10-30/mo, so recurring payment is proven too
+- The pain spikes at the trigger (layoff, graduation, visa clock) and fades once hired, which shapes retention
 
-The pain is acute enough that operators have built workarounds. That's the strongest signal that something is missing.
+Note the retention caveat: the pain is episodic. That is itself a finding, and it shapes pricing (a job-search pass may fit better than a subscription).
 
-### Where I'd find them
+### Where to find them
 
-- **Reddit:** r/ObsidianMD, r/ClaudeAI, r/LocalLLaMA, r/ChatGPTPro, r/automation, r/n8n
-- **Twitter:** the "build in public" creator scene and AI-tools-stack tweets
-- **Discord:** Obsidian, openclaw/agent communities, n8n
-- **Hacker News:** "Show HN" posts for OSS memory tools
+- Reddit: r/jobs, r/resumes, r/cscareerquestions, r/layoffs
+- LinkedIn job-seeker and layoff-support groups
+- Bootcamp and university career-services cohorts (also a B2B2C channel)
 
 ### Adjacent persona (expansion path)
 
-The broader multi-AI knowledge worker, consultants, PMs, founders, researchers who use 3+ AIs but don't have the technical comfort of the operator. **Larger TAM, lower awareness, hardest to monetize.** Reachable downstream of operator-driven evangelism, not directly.
-
----
-
-## Why this persona is the wedge
-
-- High pain, top-of-mind, recurring daily
-- Already spending on AI tools, willingness to pay is proven
-- Vocal online, distribution can be community-driven, not paid
-- Two qualifying conditions filter out casual users cleanly
-- The same governance primitives we build for them are valuable to enterprise later
-
-## Why other personas were not chosen as wedge
-
-- **AI Builder / Developer:** Pain is 9/10 but the market is taken (Mem0, Letta, Zep, Supermemory).
-- **PKM Power User (Obsidian/Notion crowd):** Pain is 7/10 and the audience is small (~1.5M Obsidian users globally). Better treated as an entry community, not as the wedge market.
-- **Multi-AI Knowledge Worker (consultant, PM):** Largest TAM, but lowest awareness and most threatened by free native lab features. Better as expansion target, not wedge.
+Bootcamps, universities, and outplacement firms who need cohorts of people hired and would pay per seat. Larger contracts, steadier than episodic individual use. Reachable once the individual product proves it works.
 
 ---
 
@@ -70,10 +51,10 @@ The broader multi-AI knowledge worker, consultants, PMs, founders, researchers w
 When the skill produces a persona profile in phase 1, it should always include:
 
 1. **The two qualifying conditions** that anchor the persona
-2. **The profile table** with the 7 standard fields
-3. **A pain rating with evidence** (not "high" or "real", a number with concrete signals)
-4. **Where to find them** (specific communities, not "online")
-5. **The adjacent persona for expansion** if relevant
-6. **An explicit comparison** to other personas considered and why they weren't chosen
+2. **The profile table** with the standard fields
+3. **A pain rating with evidence** (a number plus concrete signals, not "high")
+4. **Any caveat that shapes the model** (here, episodic pain affecting retention)
+5. **Where to find them** (specific communities, not "online")
+6. **The adjacent persona for expansion**
 
-Without these elements, the persona output is too vague to drive the rest of the thesis.
+Without these, the persona is too vague to drive the rest of the thesis.

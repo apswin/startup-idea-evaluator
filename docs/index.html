@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Context Layer · Strategy and Vision</title>
+<title>Tailored Resume Builder - Strategy and Vision</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,800;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -210,40 +210,40 @@ footer{margin-top:88px;padding-top:22px;border-top:1.5px solid var(--ink);font-f
 </style>
 </head>
 <body>
-<div style="position:fixed;top:12px;right:12px;z-index:999;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;">
-  <a href="pitch-deck.html" style="background:#16140f;color:#f4efe4;padding:8px 14px;border-radius:4px;text-decoration:none;">View pitch deck →</a>
+<div style="position:fixed;top:12px;right:12px;z-index:999;font-family:JetBrains Mono,monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;">
+  <a href="pitch-deck.html" style="background:#16140f;color:#f4efe4;padding:8px 14px;border-radius:4px;text-decoration:none;">View pitch deck</a>
 </div>
 <div class="page">
 
   <div class="brand">
-    <span class="b-title">The context layer · Strategy and vision</span>
-    <span class="b-version">VC brief · v2 · 2026</span>
+    <span class="b-title">Tailored resume builder - Strategy and vision</span>
+    <span class="b-version">Example brief - built by the skill</span>
   </div>
 
-  <h1 class="cover">A horizontal context layer for the multi-tool AI <span class="em">operator.</span></h1>
-  <p class="cover-sub">AI tools are specializing vertically. The operator running four or five of them at once has become the manual router between siloed memories. The Context Layer makes that wiring disappear, with the operator as owner.</p>
+  <h1 class="cover">A resume that rewrites itself for <span class="em">every job.</span></h1>
+  <p class="cover-sub">Most resume tools build one generic resume. The job seeker still tailors it by hand for each application. This builds a fresh, ATS-ready, job-specific resume from your real history and the job description, with a score that tells you how close you are before you apply.</p>
 
   <h2 data-num="01">Executive summary</h2>
 
   <div class="tldr">
-    <p>Every serious AI user now runs several specialized tools per project. Claude for reasoning, ChatGPT for some workflows, Gemini for image work, openclaw or similar for agents, plus a markdown vault, a video tool, a research agent. None of these tools share context with each other. As competitors, they have no reason to. The operator becomes the connective tissue, copy-pasting context by hand, every day, on every project.</p>
+    <p>In 2026, most applications are read by an Applicant Tracking System before a human sees them. A resume that does not match the job description on keywords, structure, and phrasing gets filtered out, even when the candidate is qualified. The job seeker knows this, so they tailor each resume by hand, which is slow, and they have no way to know if the result is good enough before they hit submit.</p>
 
-    <p>Three things changed in the last eighteen months that make a horizontal context layer possible now where it wasn't before. MCP became a real cross-vendor protocol. Local small models made operator-owned storage credible. And every major lab shipped a vendor-locked memory feature, which produced an audience that has felt the friction firsthand. A fourth signal arrived in 2026: a YC-backed startup, Memory Store, launched into exactly this space. The market is forming, and other people can see it too.</p>
+    <p>The Tailored Resume Builder takes the candidate's real history (LinkedIn export, an old resume, a GitHub profile, any notes they paste) plus a specific job description, and produces an ATS-ready resume tuned to that one job, with a 0 to 100 match score and line-by-line feedback on what to fix. The unit of work is not "a resume." It is "a resume for this job," regenerated per application.</p>
 
-    <p>We are not a developer memory API. That market is taken. We are not a workflow orchestrator. We are not a cloud-hosted shared-memory product like Memory Store or OpenMemory, which give broad read access and ask the user to trust the host. We are not a personal-data broker, which has a fifteen-year graveyard behind it. We are the substrate that sits across competing AI tools, owned by the user, with a Governor that decides what each agent may read and write. The defensibility is in two things the labs and the sync products cannot or will not build: a vendor-neutral position, and a governance layer with real per-agent scoping and provenance.</p>
+    <p>This is a crowded category. Rezi, Teal, Huntr, Resume Worded, Kickresume, and Upplai all exist, and many do ATS scoring. We are not trying to be a better general resume builder. The wedge is the candidate who applies to many roles and needs genuine per-job tailoring with a trustworthy score, sourced from their real artifacts rather than a form they fill in. The defensible part is the quality of the tailoring and the honesty of the score, not the editor.</p>
 
-    <p>The strategic question this brief answers is not whether the pain is real. It is, and the evidence is in money already changing hands on freelance marketplaces every day, and in a YC team racing at the same opportunity. The question is whether the audience will pay for <em>governance</em>, which is defensible, or merely <em>sync</em>, which the labs and the funded sync startups are already commoditizing. The crawl phase of our plan forces that answer cheaply, before any real capital commits.</p>
+    <p>The market is proven beyond doubt. Freelance resume writers on Upwork have written thousands of resumes each, charge well over a hundred dollars per resume, and explicitly sell ATS optimization and per-role tailoring. People already pay real money for exactly this outcome. The question is whether a product can deliver the tailored-per-job quality those writers deliver, at software margins.</p>
   </div>
 
-  <p class="lede"><span class="drop">A</span>nd there is a second thesis underneath the first one, which the rest of this document develops carefully. The same governance primitives that make this product valuable to the operator are exactly what large enterprises need but currently have no product for. That is the venture-scale path. We get there by winning the operator first.</p>
+  <p class="lede"><span class="drop">T</span>he real tension in this space is that the generic builders are cheap and everywhere, while genuinely tailored work still happens by hand on freelance marketplaces at premium prices. The opportunity is the gap between them: automated tailoring that is good enough to replace the freelancer for most candidates, most of the time.</p>
 
   <h2 data-num="02">The problem, in <em>one frame</em></h2>
-  <p>Two diagrams, one above the other. The top one shows how context moves today. The bottom shows what changes when the operator stops being the wire and starts being the owner.</p>
+  <p>The job seeker is stuck in a manual loop: read the job description, guess which keywords matter, rewrite the resume, submit, and never find out why it was rejected. The builder closes that loop with a score.</p>
 
   <div class="figure">
-    <div class="figure-cap">Figure 1 · Before and after</div>
+    <div class="figure-cap">Figure 1 - The loop today vs the loop with a score</div>
     <div class="figure-frame">
-      <svg class="figure-svg" viewBox="0 0 860 720" role="img" aria-label="Before and after diagram of how context flows between AI tools">
+      <svg class="figure-svg" viewBox="0 0 860 540" role="img" aria-label="Before and after diagram of the job application loop">
         <defs>
           <marker id="rh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
             <path d="M2 1L8 5L2 9" fill="none" stroke="#b8452a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -253,194 +253,170 @@ footer{margin-top:88px;padding-top:22px;border-top:1.5px solid var(--ink);font-f
           </marker>
         </defs>
 
-        <text x="20" y="28" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#8a3420" font-weight="500">TODAY · OPERATOR AS MANUAL ROUTER</text>
+        <text x="20" y="26" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#8a3420" font-weight="500">TODAY - BLIND MANUAL TAILORING</text>
 
-        <g font-family="JetBrains Mono,monospace" font-size="14" font-weight="500">
-          <rect x="40" y="56" width="170" height="58" rx="4" fill="#f4efe4" stroke="#16140f" stroke-width="1.5"/>
-          <text x="125" y="82" text-anchor="middle" fill="#16140f">Claude</text>
-          <text x="125" y="100" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="12" font-weight="400" fill="#5c574a">work, reasoning</text>
+        <rect x="40" y="48" width="150" height="54" rx="6" fill="#f4efe4" stroke="#16140f" stroke-width="1.5"/>
+        <text x="115" y="79" text-anchor="middle" font-family="Newsreader,serif" font-size="15" fill="#16140f">Read the JD</text>
 
-          <rect x="230" y="56" width="170" height="58" rx="4" fill="#f4efe4" stroke="#16140f" stroke-width="1.5"/>
-          <text x="315" y="82" text-anchor="middle" fill="#16140f">ChatGPT</text>
-          <text x="315" y="100" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="12" font-weight="400" fill="#5c574a">its own slice</text>
+        <rect x="240" y="48" width="150" height="54" rx="6" fill="#f4efe4" stroke="#16140f" stroke-width="1.5"/>
+        <text x="315" y="72" text-anchor="middle" font-family="Newsreader,serif" font-size="14" fill="#16140f">Guess the</text>
+        <text x="315" y="90" text-anchor="middle" font-family="Newsreader,serif" font-size="14" fill="#16140f">keywords</text>
 
-          <rect x="420" y="56" width="170" height="58" rx="4" fill="#f4efe4" stroke="#16140f" stroke-width="1.5"/>
-          <text x="505" y="82" text-anchor="middle" fill="#16140f">Gemini</text>
-          <text x="505" y="100" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="12" font-weight="400" fill="#5c574a">image work</text>
+        <rect x="440" y="48" width="150" height="54" rx="6" fill="#f4efe4" stroke="#16140f" stroke-width="1.5"/>
+        <text x="515" y="72" text-anchor="middle" font-family="Newsreader,serif" font-size="14" fill="#16140f">Rewrite by</text>
+        <text x="515" y="90" text-anchor="middle" font-family="Newsreader,serif" font-size="14" fill="#16140f">hand</text>
 
-          <rect x="610" y="56" width="170" height="58" rx="4" fill="#f4efe4" stroke="#16140f" stroke-width="1.5"/>
-          <text x="695" y="82" text-anchor="middle" fill="#16140f">openclaw</text>
-          <text x="695" y="100" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="12" font-weight="400" fill="#5c574a">agents</text>
-        </g>
+        <rect x="640" y="48" width="150" height="54" rx="6" fill="#f4efe4" stroke="#16140f" stroke-width="1.5"/>
+        <text x="715" y="79" text-anchor="middle" font-family="Newsreader,serif" font-size="15" fill="#16140f">Submit</text>
 
-        <path d="M125 114 C 125 170, 410 180, 410 230" fill="none" stroke="#b8452a" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#rh)"/>
-        <path d="M315 114 C 315 170, 415 180, 415 230" fill="none" stroke="#b8452a" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#rh)"/>
-        <path d="M505 114 C 505 170, 425 180, 425 230" fill="none" stroke="#b8452a" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#rh)"/>
-        <path d="M695 114 C 695 170, 440 180, 430 230" fill="none" stroke="#b8452a" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#rh)"/>
+        <line x1="190" y1="75" x2="240" y2="75" stroke="#b8452a" stroke-width="1.6" marker-end="url(#rh)"/>
+        <line x1="390" y1="75" x2="440" y2="75" stroke="#b8452a" stroke-width="1.6" marker-end="url(#rh)"/>
+        <line x1="590" y1="75" x2="640" y2="75" stroke="#b8452a" stroke-width="1.6" marker-end="url(#rh)"/>
 
-        <text x="530" y="170" font-family="JetBrains Mono,monospace" font-size="11" fill="#8a3420">manual · not real time · lossy</text>
+        <rect x="440" y="150" width="350" height="56" rx="6" fill="#b8452a" stroke="#8a3420" stroke-width="1.5"/>
+        <text x="615" y="174" text-anchor="middle" font-family="Fraunces,serif" font-weight="600" font-size="17" font-style="italic" fill="#f4efe4">Auto-rejection, no reason given</text>
+        <text x="615" y="194" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="1" fill="#f4efe4" opacity="0.85">THE LOOP NEVER CLOSES</text>
 
-        <rect x="245" y="238" width="350" height="64" rx="4" fill="#b8452a" stroke="#8a3420" stroke-width="1.5"/>
-        <text x="420" y="266" text-anchor="middle" font-family="Fraunces,serif" font-weight="600" font-size="22" font-style="italic" fill="#f4efe4">The operator</text>
-        <text x="420" y="288" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="1.5" fill="#f4efe4" opacity="0.85">COPY · PASTE · RE-EXPLAIN</text>
+        <path d="M715 102 L715 148" fill="none" stroke="#b8452a" stroke-width="1.6" marker-end="url(#rh)"/>
+        <text x="200" y="180" font-family="Newsreader,serif" font-style="italic" font-size="14" fill="#8a3420">No feedback. The candidate never learns why,</text>
+        <text x="200" y="200" font-family="Newsreader,serif" font-style="italic" font-size="14" fill="#8a3420">so the next application repeats the guess.</text>
 
-        <text x="420" y="328" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="14" fill="#8a3420">Every arrow is a hand-built bridge that breaks when a tool is swapped.</text>
+        <line x1="20" y1="240" x2="820" y2="240" stroke="#b8ad8e" stroke-width="0.5" stroke-dasharray="3 5"/>
 
-        <line x1="20" y1="360" x2="820" y2="360" stroke="#b8ad8e" stroke-width="0.5" stroke-dasharray="3 5"/>
+        <text x="20" y="272" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#3f4d2c" font-weight="500">WITH THE BUILDER - A CLOSED LOOP WITH A SCORE</text>
 
-        <text x="20" y="392" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#3f4d2c" font-weight="500">TOMORROW · OPERATOR AS OWNER, LAYER AS SUBSTRATE</text>
+        <rect x="40" y="296" width="180" height="84" rx="6" fill="#ece5d4" stroke="#16140f" stroke-width="1.5"/>
+        <text x="130" y="322" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="1.5" fill="#8a3420" font-weight="500">INPUTS</text>
+        <text x="130" y="344" text-anchor="middle" font-family="Newsreader,serif" font-size="13" fill="#16140f">LinkedIn, old resume,</text>
+        <text x="130" y="361" text-anchor="middle" font-family="Newsreader,serif" font-size="13" fill="#16140f">GitHub, notes</text>
+        <text x="130" y="378" text-anchor="middle" font-family="Newsreader,serif" font-size="13" fill="#16140f">+ the job description</text>
 
-        <rect x="325" y="420" width="190" height="42" rx="4" fill="#f4efe4" stroke="#16140f" stroke-width="1.5"/>
-        <text x="420" y="446" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="14" font-weight="500" fill="#16140f">The operator</text>
+        <rect x="270" y="296" width="180" height="84" rx="6" fill="#5d3a52" stroke="#3a2334" stroke-width="2"/>
+        <text x="360" y="322" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="1.5" fill="#f0deb8" font-weight="500">THE ENGINE</text>
+        <text x="360" y="344" text-anchor="middle" font-family="Fraunces,serif" font-weight="600" font-size="15" fill="#f4efe4">Tailor + score</text>
+        <text x="360" y="364" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="12" fill="#e8d6e0">match this resume</text>
+        <text x="360" y="378" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="12" fill="#e8d6e0">to this one job</text>
 
-        <line x1="420" y1="462" x2="420" y2="486" stroke="#5a6b3f" stroke-width="1.6" marker-end="url(#mh)"/>
-        <text x="450" y="478" font-family="JetBrains Mono,monospace" font-size="10" fill="#3f4d2c">feeds once</text>
+        <rect x="500" y="296" width="180" height="84" rx="6" fill="#ece5d4" stroke="#16140f" stroke-width="1.5"/>
+        <text x="590" y="322" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="1.5" fill="#8a3420" font-weight="500">OUTPUT</text>
+        <text x="590" y="344" text-anchor="middle" font-family="Newsreader,serif" font-size="13" fill="#16140f">ATS-ready resume</text>
+        <text x="590" y="361" text-anchor="middle" font-family="Newsreader,serif" font-size="13" fill="#16140f">+ score (0-100)</text>
+        <text x="590" y="378" text-anchor="middle" font-family="Newsreader,serif" font-size="13" fill="#16140f">+ line-by-line fixes</text>
 
-        <rect x="180" y="492" width="480" height="80" rx="6" fill="#5a6b3f" stroke="#3f4d2c" stroke-width="1.5"/>
-        <text x="420" y="522" text-anchor="middle" font-family="Fraunces,serif" font-weight="600" font-size="22" fill="#f4efe4">The Context Layer</text>
-        <text x="420" y="546" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="1.5" fill="#f4efe4" opacity="0.9">STORE · RETRIEVAL · PERMISSIONS &amp; PROVENANCE</text>
-        <text x="420" y="562" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="12" fill="#f4efe4" opacity="0.85">private zones never leave the operator's machine</text>
+        <rect x="730" y="296" width="90" height="84" rx="6" fill="#dbe2c8" stroke="#3f4d2c" stroke-width="1.5"/>
+        <text x="775" y="334" text-anchor="middle" font-family="Newsreader,serif" font-size="13" fill="#3f4d2c">Apply</text>
+        <text x="775" y="352" text-anchor="middle" font-family="Newsreader,serif" font-size="13" fill="#3f4d2c">with</text>
+        <text x="775" y="370" text-anchor="middle" font-family="Newsreader,serif" font-size="13" fill="#3f4d2c">confidence</text>
 
-        <path d="M260 572 C 260 620, 130 620, 125 660" fill="none" stroke="#5a6b3f" stroke-width="1.6" marker-end="url(#mh)"/>
-        <path d="M360 572 C 360 615, 320 620, 315 660" fill="none" stroke="#5a6b3f" stroke-width="1.6" marker-end="url(#mh)"/>
-        <path d="M480 572 C 480 615, 510 620, 510 660" fill="none" stroke="#5a6b3f" stroke-width="1.6" marker-end="url(#mh)"/>
-        <path d="M580 572 C 580 620, 700 620, 700 660" fill="none" stroke="#5a6b3f" stroke-width="1.6" marker-end="url(#mh)"/>
+        <line x1="220" y1="338" x2="270" y2="338" stroke="#5a6b3f" stroke-width="1.6" marker-end="url(#mh)"/>
+        <line x1="450" y1="338" x2="500" y2="338" stroke="#5a6b3f" stroke-width="1.6" marker-end="url(#mh)"/>
+        <line x1="680" y1="338" x2="730" y2="338" stroke="#5a6b3f" stroke-width="1.6" marker-end="url(#mh)"/>
 
-        <text x="600" y="610" font-family="JetBrains Mono,monospace" font-size="11" fill="#3f4d2c">right slice · fresh · permissioned</text>
+        <path d="M590 380 C 590 430, 360 430, 360 382" fill="none" stroke="#5a6b3f" stroke-width="1.4" stroke-dasharray="4 4" marker-end="url(#mh)"/>
+        <text x="380" y="424" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#3f4d2c">Score too low? Iterate before applying, not after rejection.</text>
 
-        <g font-family="JetBrains Mono,monospace" font-size="13" font-weight="500">
-          <rect x="40" y="666" width="170" height="44" rx="4" fill="#dbe2c8" stroke="#3f4d2c" stroke-width="1.5"/>
-          <text x="125" y="694" text-anchor="middle" fill="#3f4d2c">Claude</text>
-
-          <rect x="230" y="666" width="170" height="44" rx="4" fill="#dbe2c8" stroke="#3f4d2c" stroke-width="1.5"/>
-          <text x="315" y="694" text-anchor="middle" fill="#3f4d2c">ChatGPT</text>
-
-          <rect x="425" y="666" width="170" height="44" rx="4" fill="#dbe2c8" stroke="#3f4d2c" stroke-width="1.5"/>
-          <text x="510" y="694" text-anchor="middle" fill="#3f4d2c">Gemini</text>
-
-          <rect x="615" y="666" width="170" height="44" rx="4" fill="#dbe2c8" stroke="#3f4d2c" stroke-width="1.5"/>
-          <text x="700" y="694" text-anchor="middle" fill="#3f4d2c">any agent</text>
-        </g>
+        <text x="430" y="480" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="14" fill="#5c574a">The score turns a blind submission into a measurable one. That is the whole product.</text>
       </svg>
     </div>
-    <p class="figure-note">In the top diagram, every arrow runs through the human. In the bottom, the operator feeds one layer once and context flows out to every tool. That inversion is the whole thesis.</p>
+    <p class="figure-note">The generic builders stop at "here is a resume." The score closes the loop: the candidate knows, before applying, whether this version clears the bar for this specific job.</p>
   </div>
 
   <h2 data-num="03">Who buys this</h2>
-  <p>The customer is a working pattern, not a job title. Two things define them. First, they routinely use more than one AI vendor in the same project. Second, their work degrades visibly when context gets lost. Those two conditions separate the multi-tool operator from the casual AI user, and they're what we mean every time the word "operator" appears in this document.</p>
+  <p>Not every job seeker. The wedge is the high-volume applicant for whom tailoring is a real, repeated cost. Two conditions anchor the persona: they apply to many roles in a stretch, and the roles run through ATS filters where keyword and structure matching decides the first cut.</p>
 
   <table>
     <tr><th>Attribute</th><th>Description</th></tr>
-    <tr><td>Who</td><td>Solo builders, creators, indie hackers, technical PMs, AI-forward consultants</td></tr>
-    <tr><td>Stack</td><td>Reasoning AI · image AI · video AI · research agent · workflow tool · markdown vault</td></tr>
-    <tr><td>Tools per project</td><td>Four to six specialized AI tools</td></tr>
-    <tr><td>Current AI spend</td><td>Roughly $100 to $300 a month per operator across subscriptions <em>(bottom-up estimate, ref. 4)</em></td></tr>
-    <tr><td>Where they congregate</td><td>r/ObsidianMD · r/ClaudeAI · r/LocalLLaMA · r/n8n · build-in-public Twitter · openclaw community</td></tr>
-    <tr><td>What they value</td><td>Speed, control, portability across vendors, freedom from lock-in</td></tr>
-    <tr><td>Current workarounds</td><td>Obsidian with Git as makeshift memory · n8n or custom Python scripts as makeshift orchestration</td></tr>
+    <tr><td>Who</td><td>Active job switchers, new grads, career changers, laid-off tech workers, bootcamp graduates</td></tr>
+    <tr><td>Behavior</td><td>Applies to 20 to 100+ roles in a job search, each ideally tailored</td></tr>
+    <tr><td>Inputs they already have</td><td>A LinkedIn profile, an outdated resume, sometimes a GitHub or portfolio</td></tr>
+    <tr><td>What they pay for today</td><td>$100 to $400 for a freelance writer per resume, or $10 to $30/mo for a builder subscription</td></tr>
+    <tr><td>Where they congregate</td><td>r/jobs, r/resumes, r/cscareerquestions, r/layoffs, LinkedIn job-seeker groups</td></tr>
+    <tr><td>Acute trigger</td><td>A layoff, a visa clock, a graduation, or a long stretch of silent rejections</td></tr>
   </table>
 
-  <p>This is the wedge. The whole company is larger, and the next sections walk through why.</p>
+  <p>The pain is sharpest at the moment of repeated, unexplained rejection. That is when the candidate goes looking, and that is when they will pay.</p>
 
   <h2 data-num="04">Real demand, in <em>real money</em></h2>
-  <p>Survey responses about whether someone would pay for a thing are weak evidence. What matters is whether they already are. Look at Upwork, the largest freelance marketplace, and the answer arrives without needing to ask anyone. Operators are posting paid jobs every day asking freelancers to stitch their AI tools together. This is the pain monetized, today, by the people who feel it most.</p>
+  <p>This market does not need to be argued for. People are paying for the exact outcome right now, at premium prices, on freelance platforms, and through existing subscriptions.</p>
 
-  <p class="pullquote">The pain isn't hypothetical. It's a daily line item on a freelance invoice.</p>
+  <p class="pullquote">Freelance resume writers on Upwork advertise thousands of resumes written and charge well over a hundred dollars each. The tailored resume is already a paid product.</p>
 
-  <p>A sample from active Upwork posts in early-to-mid 2026 (full citations in Appendix B):</p>
+  <p>Evidence from Upwork's resume-writer directories, reviewed May 2026 (links in Appendix B):</p>
 
   <table>
-    <tr><th>Job title</th><th>What the operator wanted</th><th>Budget</th><th>Posted</th></tr>
-    <tr><td>AI Automation Expert &amp; Agentic Workflow Developer (n8n, Claude)</td><td>Build autonomous workflows in n8n integrated with Claude that reason, select tools, and execute tasks. Integrate CRM, Slack, Google Sheets into unified workflow.</td><td>$25 fixed (initial)</td><td>Apr 4, 2026</td></tr>
-    <tr><td>n8n Workflow Automation Expert: Build Simple AI Automation</td><td>Workflow connecting 2-3 tools (Google Sheets, Gmail, Telegram, Airtable, OpenAI). Multiple operators asking for variants of the same pattern.</td><td>$5 fixed (per workflow)</td><td>May 7, 2026</td></tr>
-    <tr><td>n8n Automation Engineer: API Integrations &amp; Workflow Systems</td><td>Multi-tool integrations, webhook events, scheduled workflows. Move and process data across platforms with minimal manual intervention.</td><td>$400 fixed</td><td>Feb 11, 2026</td></tr>
-    <tr><td>AI Automation Workflow with n8n for Lead Generation and CRM</td><td>Design and implement an AI workflow using n8n, integrate with CRM, automate lead pipeline.</td><td>$5 fixed (initial)</td><td>Apr 30, 2026</td></tr>
+    <tr><th>Signal</th><th>What it shows</th></tr>
+    <tr><td>Freelancer volume</td><td>Top writers advertise 1,500 to 4,400+ resumes written, with hundreds to thousands of 5-star reviews. This is a deep, established paid market.</td></tr>
+    <tr><td>Explicit ATS framing</td><td>Nearly every freelancer profile leads with "ATS-optimized" and "keyword optimization for ATS." The pain is named by the sellers, not just buyers.</td></tr>
+    <tr><td>Per-role tailoring</td><td>Profiles sell "targeted" resumes and per-role customization, which is exactly the unit of work the product automates.</td></tr>
+    <tr><td>Price points</td><td>Freelance writers note their services "would cost well over $200" elsewhere. The tailored resume commands real money.</td></tr>
   </table>
-
-  <p>The volume and consistency matter more than any single post. Upwork's own n8n expert directory lists thousands of freelancers with a median rate of <strong>roughly $35/hour and a range of $20 to $60/hour</strong> (ref. 11). Freelancer profiles routinely list multi-tool stacks that exactly match the operator persona: n8n, Make, Zapier, openclaw, Claude, ChatGPT, Gemini, Airtable, Supabase, Twilio, ElevenLabs, LangChain. The freelancers describe themselves as people who "transform operational bottlenecks into scalable, automated systems" because the operators paying them don't want to do the stitching themselves.</p>
 
   <div class="metric-grid">
     <div class="metric">
-      <div class="ml">Active freelancer rate</div>
-      <div class="mv">$35/hr<span class="small"> median</span></div>
-      <div class="mn">n8n + AI automation freelancers on Upwork, range $20-$60/hr. The operator is paying this rate today to make the wiring disappear (ref. 11).</div>
+      <div class="ml">Freelance price per resume</div>
+      <div class="mv">$100-400</div>
+      <div class="mn">What candidates pay a human for a tailored, ATS-ready resume today. The software price ceiling sits below this, the value ceiling is anchored by it.</div>
     </div>
     <div class="metric">
-      <div class="ml">Job posts seen</div>
-      <div class="mv">Daily</div>
-      <div class="mn">New AI workflow automation posts appear on Upwork every day in 2026, ranging from $5 micro-projects to $400-$1000+ engagements (ref. 12).</div>
+      <div class="ml">Builder subscriptions</div>
+      <div class="mv">$10-30<span class="small">/mo</span></div>
+      <div class="mn">Rezi, Teal, Kickresume and others already monetize at this tier, proving recurring willingness to pay for the software version.</div>
     </div>
     <div class="metric">
-      <div class="ml">Repeat pattern</div>
-      <div class="mv">Multi-tool</div>
-      <div class="mn">Almost every post specifies stitching across 3+ specific AI tools. Operators name the tools because the operator-as-router pain is tool-specific (ref. 12).</div>
+      <div class="ml">Application volume</div>
+      <div class="mv">20-100+</div>
+      <div class="mn">Roles a serious job seeker applies to in one search. Per-application tailoring at that volume is the pain the product removes.</div>
     </div>
   </div>
 
   <h4>What this evidence is, and what it isn't</h4>
-  <p>This proves that operators are willing to pay <em>someone</em> to solve this problem right now, with real money. It does not yet prove they would pay <em>us</em> at a recurring SaaS price. The crawl-phase OSS skill is designed to bridge that gap. A small slice of operators currently spending $35-100/hour with a freelancer would happily pay $20/month for an always-on product that does the same job, especially one they can re-configure themselves instead of going back to the freelancer for every iteration.</p>
-
-  <p>The Upwork evidence also explains the persona's current workaround in stronger detail. n8n and openclaw aren't theoretical alternatives. They're the duct tape the operator pays freelancers to install. Our product replaces the freelancer engagement with infrastructure the operator can run themselves.</p>
+  <p>It proves the tailored resume is a paid product with deep, established demand, at both freelance and subscription price points. It does not prove a new entrant can win share in a crowded field. That is the central risk, addressed in section 9, and the reason the wedge is narrow: the high-volume applicant who needs per-job tailoring with a trustworthy score, not the casual user who wants one generic resume.</p>
 
   <h2 data-num="05">The market</h2>
-  <p>Different framings of "AI memory" produce wildly different numbers. Picking the largest one would misrepresent what we're actually building, so we won't.</p>
+  <p>The resume and career-services market is large and well-established. The relevant slice is the AI-assisted, ATS-optimization sub-segment, which is where the growth and the willingness to pay both sit.</p>
 
   <div class="metric-grid">
     <div class="metric">
-      <div class="ml">TAM · 2030</div>
-      <div class="mv">$28.45B</div>
-      <div class="mn">Agentic AI orchestration and memory systems category, 35.32% CAGR. Cited as <em>ceiling</em>, not our slice. Ref. 5</div>
+      <div class="ml">Category</div>
+      <div class="mv">Large, proven</div>
+      <div class="mn">Global resume-writing and career-services spend is well-established. Freelance marketplaces alone move significant volume. <em>Size to a specific figure with a market report before external use.</em></div>
     </div>
     <div class="metric">
-      <div class="ml">SAM · bottom-up</div>
-      <div class="mv">$300 to 600M</div>
-      <div class="mn">Consumer and operator memory sub-segment across PKM-adjacent communities. <em>Estimate, to be tightened in validation</em></div>
+      <div class="ml">SAM - AI builders</div>
+      <div class="mv">Crowded</div>
+      <div class="mn">A dozen funded or established AI resume builders already monetize at $10-30/mo. Real, but contested.</div>
     </div>
     <div class="metric">
-      <div class="ml">SOM · year 2</div>
-      <div class="mv">~$7M ARR</div>
-      <div class="mn">Roughly 30K paying operators at $20/mo. Year 1: ~$1.2M ARR at 5K operators</div>
+      <div class="ml">SOM - the wedge</div>
+      <div class="mv">High-volume applicants</div>
+      <div class="mn">Job seekers applying to many roles who need per-job tailoring and a score. A slice of the SAM, but the one that pays and refers.</div>
     </div>
   </div>
 
-  <h4>What we are deliberately not claiming</h4>
+  <h4>What this market read does not claim</h4>
   <ul class="q">
-    <li>The full <strong>$28 billion agentic memory TAM</strong> is mostly developer infrastructure. That's Mem0, Letta, AWS AgentCore territory. The race there is over.</li>
-    <li>The <strong>$467 billion AI software TAM</strong> is too broad to mean anything for us.</li>
-    <li>The <strong>"personal data control" TAM</strong> has been pitched repeatedly since 2012. Digi.me, Personal.com, Datacoup, Meeco. None reached venture scale. We don't claim it either.</li>
+    <li>It does not claim the whole resume-builder market is winnable. Most of it is taken by incumbents with brand and SEO.</li>
+    <li>It does not claim AI resume building is novel. It is not. The wedge is tailoring quality and score honesty, not the existence of a builder.</li>
+    <li>It does not put a precise dollar TAM here without a sourced market report. That is a gap to fill before any external use.</li>
   </ul>
 
-  <p>The numbers above are large enough to validate a venture path <em>if</em> the operator wedge expands into broader knowledge workers and, eventually, enterprise. They are small enough on their own that the expansion path is load-bearing. The next section is about why the expansion isn't speculative.</p>
+  <h2 data-num="06">The wedge, and where it could <em>expand</em></h2>
+  <p>The wedge is the high-volume applicant who needs genuine per-job tailoring. Win them by being demonstrably better at one thing the generic builders treat as a feature: the quality of the tailoring and the trustworthiness of the score.</p>
 
-  <h2 data-num="06">Why the operator wedge becomes an <em>enterprise</em> story</h2>
-
-  <p class="pullquote">Every governance primitive we'd build for the operator is something a CISO at a large company is currently trying to enforce with a PDF and a prayer.</p>
-
-  <p>Walk into any sufficiently large bank, hospital, law firm, or pharma company today and ask how they govern employee AI use. You'll get a policy document. Don't paste customer data into ChatGPT. Don't share source code with AI assistants. Don't put trial data into Claude. These policies exist. Enforcement does not. Employees use AI tools daily because the tools are useful. The native memory features in those tools sit outside any corporate audit boundary, and IT cannot see what's been written into them or what flowed out.</p>
-
-  <p>What that company actually needs is the same set of primitives we'd build for the operator, repackaged. Per-tool, per-zone access rules, so the company can say "Cursor may read this code repo but never this customer database, and ChatGPT may not read either." Signed provenance, so an audit can answer "what did Claude see about this case, and when." Append-only history, so nothing critical gets silently overwritten. An admin surface for IT and legal, so policy becomes enforcement instead of suggestion.</p>
-
-  <p>This matters for the venture case for a specific reason. The operator wedge, on its own, plausibly tops out as a low-single-digit-million ARR business. A real business, a poor venture outcome. The same primitives sold into the enterprise as governance and compliance infrastructure carry an order of magnitude higher ACV, and the buyer pays for legal cover rather than productivity. That changes the upside materially.</p>
-
-  <p>We are not starting in enterprise. The reasons are practical, and we want to name them.</p>
+  <p>The expansion paths, in order of nearness. First, adjacent job-search artifacts for the same user: cover letters, LinkedIn profile rewrites, and recruiter outreach messages, all tailored from the same history. Second, a B2B2C channel through bootcamps, universities, and outplacement firms who need to get cohorts of people hired and would pay per seat. Third, the harder and larger move: flip to the employer side, where the same parsing and scoring tech becomes candidate-screening infrastructure. That last one is a different company and a different buyer, noted as a possible future, not a plan.</p>
 
   <div class="aside">
-    <h4>Why not start in enterprise</h4>
-    <p>Selling into a regulated company means SOC 2, security review, procurement cycles measured in quarters, and a product surface (admin console, SSO, role-based access, audit logs, compliance reporting) that's substantially different from the operator product. None of which a non-technical solo founder can credibly lead at month zero.</p>
-    <p>Starting in the operator market lets us build the primitives, prove the product, and accumulate the technical depth and the team that an enterprise sale will require. The same governance features are valuable to both audiences. The packaging, the buyer, and the price differ. We earn the right to sell into enterprise by winning the operator first.</p>
+    <h4>The caution on expansion</h4>
+    <p>The employer-side flip is tempting because the budgets are bigger, but it puts the product in direct competition with established ATS vendors and recruiting tools. It also creates a conflict: a product that helps candidates beat ATS filters and a product that helps employers filter candidates are philosophically opposed. Pick a side. The wedge here is candidate-side. The B2B2C cohort channel is the cleaner expansion.</p>
   </div>
 
-  <p>This is a two-stage company. Stage one is the operator wedge, the venture-defensible path we have the founder-fit and unfair advantage to start. Stage two is enterprise governance, where the venture-scale outcome lives. Both stages share the same product core. That's what makes the path coherent rather than a pivot.</p>
-
-  <p>Memory Store's launch sharpens the bridge between the two stages. They went straight at the team market, shared institutional memory with broad access and no governance. That leaves a specific opening between the solo operator and the large enterprise: the small team that needs governance the cloud sync products don't provide. A five-person law firm, a healthcare consultancy, a financial advisor. These buyers feel the "who can see what" problem acutely and can't wait for a SOC 2 enterprise rollout. They are the stepping stone from operator to enterprise, and the sync-first competitors are not serving them.</p>
-
   <h2 data-num="07">What we're building</h2>
-  <p>The store and the retrieval layer feed a Governor, an edge model that decides what each agent may read and write and projects a scoped slice of the master memory to each one. The Governor is the centerpiece. It is the part that is hard to copy and the part that carries into the enterprise story. Sold to the operator now, repackaged for enterprise later, the architecture is the same in both cases.</p>
+  <p>The candidate's real history goes in once. For each job description, an engine tailors a resume to that specific role, scores it, and shows what to fix. The score is the product's spine: it is what the generic builders do not do well and what the freelancers charge for.</p>
 
   <div class="figure">
-    <div class="figure-cap">Figure 2 · The product, with the Governor at the center</div>
+    <div class="figure-cap">Figure 2 - The product</div>
     <div class="figure-frame">
-      <svg class="figure-svg" viewBox="0 0 860 470" role="img" aria-label="Architecture: store and retrieval feed a Governor that projects scoped memory slices to each agent">
+      <svg class="figure-svg" viewBox="0 0 860 400" role="img" aria-label="Architecture: inputs feed an engine that tailors and scores per job description">
         <defs>
           <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
             <path d="M2 1L8 5L2 9" fill="none" stroke="#16140f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -450,362 +426,254 @@ footer{margin-top:88px;padding-top:22px;border-top:1.5px solid var(--ink);font-f
           </marker>
         </defs>
 
-        <text x="20" y="26" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#8a3420" font-weight="500">USER-OWNED MEMORY (M0)</text>
+        <text x="20" y="26" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#8a3420" font-weight="500">CANDIDATE HISTORY (ENTERED ONCE)</text>
 
-        <rect x="60" y="40" width="320" height="104" rx="6" fill="#ece5d4" stroke="#16140f" stroke-width="1.5"/>
-        <text x="220" y="66" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#8a3420" font-weight="500">STORE</text>
-        <text x="220" y="92" text-anchor="middle" font-family="Fraunces,serif" font-weight="600" font-size="18" fill="#16140f">Markdown + vector index</text>
-        <text x="220" y="116" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">user-owned, local-first,</text>
-        <text x="220" y="133" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">notes, docs, meeting captures</text>
+        <rect x="40" y="44" width="330" height="92" rx="6" fill="#ece5d4" stroke="#16140f" stroke-width="1.5"/>
+        <text x="205" y="70" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#8a3420" font-weight="500">SOURCES</text>
+        <text x="205" y="96" text-anchor="middle" font-family="Fraunces,serif" font-weight="600" font-size="17" fill="#16140f">LinkedIn - resume - GitHub</text>
+        <text x="205" y="118" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">plus any notes the candidate pastes</text>
 
-        <rect x="420" y="40" width="320" height="104" rx="6" fill="#ece5d4" stroke="#16140f" stroke-width="1.5"/>
-        <text x="580" y="66" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#8a3420" font-weight="500">RETRIEVAL</text>
-        <text x="580" y="92" text-anchor="middle" font-family="Fraunces,serif" font-weight="600" font-size="18" fill="#16140f">RAG layer</text>
-        <text x="580" y="116" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">returns the right slice,</text>
-        <text x="580" y="133" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">not whole files</text>
+        <rect x="490" y="44" width="330" height="92" rx="6" fill="#ece5d4" stroke="#16140f" stroke-width="1.5"/>
+        <text x="655" y="70" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#8a3420" font-weight="500">PER APPLICATION</text>
+        <text x="655" y="96" text-anchor="middle" font-family="Fraunces,serif" font-weight="600" font-size="17" fill="#16140f">The job description</text>
+        <text x="655" y="118" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">pasted or linked, one per role</text>
 
-        <line x1="220" y1="144" x2="380" y2="196" stroke="#16140f" stroke-width="1.5" marker-end="url(#ah)"/>
-        <line x1="580" y1="144" x2="480" y2="196" stroke="#16140f" stroke-width="1.5" marker-end="url(#ah)"/>
+        <line x1="205" y1="136" x2="360" y2="194" stroke="#16140f" stroke-width="1.5" marker-end="url(#ah)"/>
+        <line x1="655" y1="136" x2="500" y2="194" stroke="#16140f" stroke-width="1.5" marker-end="url(#ah)"/>
 
-        <rect x="250" y="200" width="360" height="92" rx="8" fill="#5d3a52" stroke="#3a2334" stroke-width="2"/>
-        <text x="430" y="228" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#f0deb8" font-weight="500">THE GOVERNOR · EDGE MODEL</text>
-        <text x="430" y="254" text-anchor="middle" font-family="Fraunces,serif" font-weight="600" font-size="20" fill="#f4efe4">Decides read / write per agent</text>
-        <text x="430" y="278" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#e8d6e0">rule-based + ML · signed provenance · projects scoped slices</text>
+        <rect x="250" y="198" width="360" height="92" rx="8" fill="#5d3a52" stroke="#3a2334" stroke-width="2"/>
+        <text x="430" y="226" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2" fill="#f0deb8" font-weight="500">THE ENGINE</text>
+        <text x="430" y="252" text-anchor="middle" font-family="Fraunces,serif" font-weight="600" font-size="19" fill="#f4efe4">Tailor to this job, then score it</text>
+        <text x="430" y="276" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#e8d6e0">keyword match, structure, phrasing, honest 0-100 score</text>
 
-        <line x1="340" y1="292" x2="180" y2="350" stroke="#5d3a52" stroke-width="1.5" marker-end="url(#ph2)"/>
-        <line x1="400" y1="292" x2="360" y2="350" stroke="#5d3a52" stroke-width="1.5" marker-end="url(#ph2)"/>
-        <line x1="460" y1="292" x2="500" y2="350" stroke="#5d3a52" stroke-width="1.5" marker-end="url(#ph2)"/>
-        <line x1="520" y1="292" x2="680" y2="350" stroke="#5d3a52" stroke-width="1.5" marker-end="url(#ph2)"/>
-
-        <text x="625" y="324" font-family="JetBrains Mono,monospace" font-size="10" fill="#5d3a52">scoped slice per agent</text>
+        <line x1="340" y1="290" x2="220" y2="346" stroke="#5d3a52" stroke-width="1.5" marker-end="url(#ph2)"/>
+        <line x1="430" y1="290" x2="430" y2="346" stroke="#5d3a52" stroke-width="1.5" marker-end="url(#ph2)"/>
+        <line x1="520" y1="290" x2="640" y2="346" stroke="#5d3a52" stroke-width="1.5" marker-end="url(#ph2)"/>
 
         <g font-family="JetBrains Mono,monospace" font-size="12" font-weight="500">
-          <rect x="60" y="354" width="170" height="52" rx="6" fill="#dbe2c8" stroke="#3f4d2c" stroke-width="1.5"/>
-          <text x="145" y="376" text-anchor="middle" fill="#3f4d2c">Claude (M1)</text>
-          <text x="145" y="393" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="11" font-weight="400" fill="#5c574a">work + projects</text>
+          <rect x="60" y="350" width="190" height="40" rx="6" fill="#dbe2c8" stroke="#3f4d2c" stroke-width="1.5"/>
+          <text x="155" y="375" text-anchor="middle" fill="#3f4d2c">ATS-ready resume</text>
 
-          <rect x="245" y="354" width="170" height="52" rx="6" fill="#dbe2c8" stroke="#3f4d2c" stroke-width="1.5"/>
-          <text x="330" y="376" text-anchor="middle" fill="#3f4d2c">ChatGPT (M2)</text>
-          <text x="330" y="393" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="11" font-weight="400" fill="#5c574a">casual only</text>
+          <rect x="335" y="350" width="190" height="40" rx="6" fill="#dbe2c8" stroke="#3f4d2c" stroke-width="1.5"/>
+          <text x="430" y="375" text-anchor="middle" fill="#3f4d2c">Match score 0-100</text>
 
-          <rect x="430" y="354" width="170" height="52" rx="6" fill="#dbe2c8" stroke="#3f4d2c" stroke-width="1.5"/>
-          <text x="515" y="376" text-anchor="middle" fill="#3f4d2c">Travel agent (M3)</text>
-          <text x="515" y="393" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="11" font-weight="400" fill="#5c574a">trips + prefs</text>
-
-          <rect x="615" y="354" width="170" height="52" rx="6" fill="#dbe2c8" stroke="#3f4d2c" stroke-width="1.5"/>
-          <text x="700" y="376" text-anchor="middle" fill="#3f4d2c">Tax agent (Mn)</text>
-          <text x="700" y="393" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="11" font-weight="400" fill="#5c574a">finance scope</text>
+          <rect x="610" y="350" width="190" height="40" rx="6" fill="#dbe2c8" stroke="#3f4d2c" stroke-width="1.5"/>
+          <text x="705" y="375" text-anchor="middle" fill="#3f4d2c">Line-by-line fixes</text>
         </g>
-
-        <text x="430" y="440" text-anchor="middle" font-family="Newsreader,serif" font-style="italic" font-size="14" fill="#5c574a">The private zone (health, finances) is never projected to any cloud agent. The Governor enforces that boundary.</text>
       </svg>
     </div>
-    <p class="figure-note">The Governor is rendered in plum because it's the centerpiece, the defensible primitive, and the bridge to the enterprise story. The store and retrieval are necessary plumbing. The Governor is the company.</p>
+    <p class="figure-note">The engine is rendered in plum because the tailoring-and-scoring quality is the defensible part. Anyone can build a resume editor. The JD-specific score, if it can be trusted, is the thing worth and the thing worth paying for.</p>
   </div>
 
   <h2 data-num="08">Where we sit on the <em>map</em></h2>
-  <p>Four quadrants. Three are occupied. The fourth is where we live.</p>
+  <p>The field is crowded. Stating that plainly is the point of this section. Most tools are generic builders with ATS scoring bolted on. The opening is depth of per-job tailoring sourced from real artifacts.</p>
 
   <div class="figure">
-    <div class="figure-cap">Figure 3 · Competitive landscape</div>
+    <div class="figure-cap">Figure 3 - Competitive landscape</div>
     <div class="figure-frame">
-      <svg class="figure-svg" viewBox="0 0 860 460" role="img" aria-label="Four-quadrant view of competitive landscape">
+      <svg class="figure-svg" viewBox="0 0 860 460" role="img" aria-label="Four-quadrant competitive landscape">
         <line x1="430" y1="40" x2="430" y2="420" stroke="#b8ad8e" stroke-width="0.5"/>
         <line x1="40" y1="230" x2="820" y2="230" stroke="#b8ad8e" stroke-width="0.5"/>
 
-        <text x="60" y="60" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#5c574a" font-weight="500">DEVELOPER INFRA · CROWDED</text>
+        <text x="60" y="60" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#5c574a" font-weight="500">GENERIC BUILDERS - CROWDED</text>
         <rect x="60" y="80" width="340" height="130" rx="6" fill="#ece5d4" stroke="#16140f" stroke-width="1.5"/>
-        <text x="80" y="110" font-family="Fraunces,serif" font-weight="600" font-size="18" fill="#16140f">Memory APIs for devs</text>
-        <text x="80" y="135" font-family="JetBrains Mono,monospace" font-size="12" fill="#5c574a">Mem0 · Letta · Zep · Supermemory</text>
-        <text x="80" y="160" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">Crowded, well-funded, sold to developers.</text>
-        <text x="80" y="178" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">A different buyer entirely.</text>
-        <text x="80" y="200" font-family="JetBrains Mono,monospace" font-size="11" fill="#8a3420" font-weight="500">↳ NOT US</text>
+        <text x="80" y="110" font-family="Fraunces,serif" font-weight="600" font-size="18" fill="#16140f">Template-first builders</text>
+        <text x="80" y="135" font-family="JetBrains Mono,monospace" font-size="11" fill="#5c574a">Kickresume, Canva, Zety, Indeed</text>
+        <text x="80" y="160" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">Fill in a form, get a formatted resume.</text>
+        <text x="80" y="178" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">Tailoring is manual.</text>
+        <text x="80" y="200" font-family="JetBrains Mono,monospace" font-size="11" fill="#8a3420" font-weight="500">- NOT THE WEDGE</text>
 
-        <text x="460" y="60" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#5c574a" font-weight="500">BROAD-ACCESS SYNC · ABSORPTION RISK</text>
+        <text x="460" y="60" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#5c574a" font-weight="500">SCORERS - PARTIAL OVERLAP</text>
         <rect x="460" y="80" width="340" height="130" rx="6" fill="#ece5d4" stroke="#16140f" stroke-width="1.5"/>
-        <text x="480" y="108" font-family="Fraunces,serif" font-weight="600" font-size="18" fill="#16140f">Native + funded sync</text>
-        <text x="480" y="132" font-family="JetBrains Mono,monospace" font-size="11" fill="#5c574a">Lab memory · Memory Store (YC)</text>
-        <text x="480" y="156" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">Cloud-hosted, broad read access,</text>
-        <text x="480" y="174" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">trust the host. No per-agent scoping.</text>
-        <text x="480" y="200" font-family="JetBrains Mono,monospace" font-size="11" fill="#8a3420" font-weight="500">↳ NOT US (the real threat)</text>
+        <text x="480" y="110" font-family="Fraunces,serif" font-weight="600" font-size="18" fill="#16140f">ATS scorers + builders</text>
+        <text x="480" y="135" font-family="JetBrains Mono,monospace" font-size="11" fill="#5c574a">Rezi, Teal, Resume Worded, Upplai</text>
+        <text x="480" y="160" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">Real ATS scoring. Strong incumbents.</text>
+        <text x="480" y="178" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">The real competition.</text>
+        <text x="480" y="200" font-family="JetBrains Mono,monospace" font-size="11" fill="#8a3420" font-weight="500">- THE REAL COMPETITION</text>
 
-        <text x="60" y="252" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#5c574a" font-weight="500">ORCHESTRATION · DIFFERENT SURFACE</text>
+        <text x="60" y="252" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#5c574a" font-weight="500">HUMAN WRITERS - PREMIUM</text>
         <rect x="60" y="272" width="340" height="130" rx="6" fill="#ece5d4" stroke="#16140f" stroke-width="1.5"/>
-        <text x="80" y="302" font-family="Fraunces,serif" font-weight="600" font-size="18" fill="#16140f">Workflow tools</text>
-        <text x="80" y="327" font-family="JetBrains Mono,monospace" font-size="12" fill="#5c574a">n8n · Zapier · Gumloop · Lindy</text>
-        <text x="80" y="352" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">Different surface. We feed them,</text>
-        <text x="80" y="370" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">we don't replace them.</text>
-        <text x="80" y="392" font-family="JetBrains Mono,monospace" font-size="11" fill="#8a3420" font-weight="500">↳ NOT US</text>
+        <text x="80" y="302" font-family="Fraunces,serif" font-weight="600" font-size="18" fill="#16140f">Freelance resume writers</text>
+        <text x="80" y="327" font-family="JetBrains Mono,monospace" font-size="11" fill="#5c574a">Upwork, Fiverr, TopResume</text>
+        <text x="80" y="352" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">Best tailoring, $100-400, slow.</text>
+        <text x="80" y="370" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">Proof people pay for tailoring.</text>
+        <text x="80" y="392" font-family="JetBrains Mono,monospace" font-size="11" fill="#8a3420" font-weight="500">- THE PRICE ANCHOR</text>
 
-        <text x="460" y="252" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#3f4d2c" font-weight="500">OPERATOR-OWNED · GOVERNANCE-FIRST</text>
+        <text x="460" y="252" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#3f4d2c" font-weight="500">DEEP PER-JOB TAILORING FROM REAL ARTIFACTS</text>
         <rect x="460" y="272" width="340" height="130" rx="6" fill="#5a6b3f" stroke="#3f4d2c" stroke-width="1.5"/>
-        <text x="480" y="300" font-family="Fraunces,serif" font-weight="600" font-size="18" fill="#f4efe4">The Context Layer</text>
-        <text x="480" y="325" font-family="JetBrains Mono,monospace" font-size="11" fill="#f4efe4" opacity="0.85">a Governor, not a sync engine</text>
-        <text x="480" y="350" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#f4efe4" opacity="0.9">User-owned. Per-agent scoping and</text>
-        <text x="480" y="368" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#f4efe4" opacity="0.9">provenance the sync products skip.</text>
-        <text x="480" y="392" font-family="JetBrains Mono,monospace" font-size="11" fill="#f0deb8" font-weight="500">↳ THE OPENING</text>
+        <text x="480" y="300" font-family="Fraunces,serif" font-weight="600" font-size="18" fill="#f4efe4">The Tailored Builder</text>
+        <text x="480" y="325" font-family="JetBrains Mono,monospace" font-size="11" fill="#f4efe4" opacity="0.85">freelance quality at software speed</text>
+        <text x="480" y="350" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#f4efe4" opacity="0.9">Real history in, per-JD resume +</text>
+        <text x="480" y="368" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#f4efe4" opacity="0.9">trustworthy score out.</text>
+        <text x="480" y="392" font-family="JetBrains Mono,monospace" font-size="11" fill="#f0deb8" font-weight="500">- THE OPENING (narrow)</text>
       </svg>
     </div>
-    <p class="figure-note">Memory Store and the labs sit in the top-right: cloud-hosted, broad-access sync. They've proven the market is real and skipped the governance layer entirely. We sit in the bottom-right, the only quadrant where memory is user-owned and access is scoped per agent. That's the slot the others' incentives keep them out of.</p>
+    <p class="figure-note">The opening is narrow and contested. The bet is that the incumbent scorers treat tailoring as a feature on top of a builder, while the freelancers prove tailoring is the actual product. Winning means being best at tailoring from real artifacts, not at having an editor.</p>
   </div>
 
   <h2 data-num="09">What could kill this</h2>
-  <p>The risks, in roughly the order a VC partner would raise them. Severity and kill criteria are included where they apply.</p>
+  <p>The risks, in roughly the order an investor would raise them. This is a crowded market, so risk 1 is the heavy one.</p>
 
   <table class="risk-table">
     <tr><th>#</th><th>Risk</th><th>Likely</th><th>Fatal</th><th>Mitigation and kill criterion</th></tr>
     <tr>
       <td class="num">1</td>
-      <td><strong>Platform absorption and funded sync competitors.</strong> A lab ships free cross-AI memory with scoping, or a funded startup wins the sync market first. Anthropic shipped free import in March 2026. Memory Store (YC P26) launched cross-tool memory in 2026 with real traction.</td>
+      <td><strong>Crowded field, no room.</strong> Rezi, Teal, Resume Worded and others already do AI resumes with ATS scoring, with brand and SEO moats.</td>
       <td><span class="sev sev-h">High</span></td>
       <td><span class="sev sev-x">Exist.</span></td>
-      <td>We don't compete on sync, which is what they all do. We compete on the Governor: user-owned, per-agent scoping, provenance. Memory Store is cloud-hosted broad-access with no governance layer, so it's a foil, not a substitute. If a lab or sync player ships true per-agent governance, we pivot harder into enterprise.</td>
+      <td>Do not build another general builder. Win one narrow thing: tailoring quality from real artifacts, with an honest score. Kill criterion: if blind tests show our tailored resume is not clearly better than Rezi or Teal for the same JD, stop.</td>
     </tr>
     <tr>
       <td class="num">2</td>
-      <td><strong>The pain is agreeable, not top of mind.</strong> Operators nod at the description and then keep pasting bios. This is the failure mode that killed the personal-data-vault cohort.</td>
+      <td><strong>The labs absorb it.</strong> ChatGPT and Gemini already tailor resumes from a pasted JD for free. Good enough for many.</td>
       <td><span class="sev sev-h">High</span></td>
-      <td><span class="sev sev-x">Exist.</span></td>
-      <td>The crawl-phase OSS skill measures this directly. We watch installs and returns, not survey replies. <strong>Kill: under 500 installs and no governance-specific feature requests in 90 days.</strong></td>
+      <td><span class="sev sev-h">High</span></td>
+      <td>The free chat route has no score, no real-artifact ingestion, no per-application memory. Defensibility is the score and the structured history, not the text generation. If those do not matter to users, the product is a wrapper.</td>
     </tr>
     <tr>
       <td class="num">3</td>
-      <td><strong>MCP fetching is commodity.</strong> If any tool can query any MCP server, operators just point at a free OSS server. No moat.</td>
+      <td><strong>The score is not trustworthy.</strong> ATS systems are opaque and varied. A score that does not correlate with real callbacks is worse than none.</td>
+      <td><span class="sev sev-m">Medium</span></td>
       <td><span class="sev sev-h">High</span></td>
-      <td><span class="sev sev-h">High</span></td>
-      <td>The fetch is table stakes. Defensibility is in permissions, provenance, UX, and (in stage two) the enterprise admin surface. The free skill must show pull on governance, not just sync, before product capital commits.</td>
+      <td>Validate the score against real outcomes (callbacks) early, not against a guess of ATS internals. State clearly what the score means. A dishonest score destroys trust permanently.</td>
     </tr>
     <tr>
       <td class="num">4</td>
-      <td><strong>Non-technical solo founder, technical product.</strong> The MCP server, retrieval layer, and integrations are real engineering. Founder can't personally lead the build.</td>
-      <td><span class="sev sev-h">High</span></td>
-      <td><span class="sev sev-h">High</span></td>
-      <td>Crawl phase is deliberately non-engineering (conventions, instructions, markdown). The walk phase requires a technical co-founder or strong contractor. Recruitment is the explicit gate between phase one and two.</td>
+      <td><strong>Sameness penalty.</strong> AI-generated resumes increasingly read identically, and recruiters and ATS are starting to flag the hollow tone.</td>
+      <td><span class="sev sev-m">Medium</span></td>
+      <td><span class="sev sev-m">Med</span></td>
+      <td>Tailor from the candidate's real, specific achievements, not generic phrasing. The real-artifact ingestion is what keeps the voice human, which is the same thing that makes it defensible.</td>
     </tr>
     <tr>
       <td class="num">5</td>
-      <td><strong>Operator wedge alone is a lifestyle business.</strong> Strong operator penetration may cap at low-single-digit-million ARR.</td>
+      <td><strong>One-time use, no retention.</strong> People resume-build during a job search, then leave. Hard to build recurring revenue.</td>
       <td><span class="sev sev-m">Medium</span></td>
-      <td><span class="sev sev-h">High</span></td>
-      <td>Enterprise is the venture path. Stage one success criteria include observable evangelism into broader knowledge workers, and a credible enterprise pilot lined up by month 18.</td>
-    </tr>
-    <tr>
-      <td class="num">6</td>
-      <td><strong>Enterprise sale is harder than we think.</strong> Long cycles, security review, SOC 2, procurement. Even with great product, the apparatus crushes a young team.</td>
-      <td><span class="sev sev-m">Medium</span></td>
-      <td><span class="sev sev-h">High</span></td>
-      <td>We don't start in enterprise. We earn entry via design partners surfaced from late-stage operator distribution. We add enterprise-readiness (audit, SSO) only when there's a paying or near-paying design partner pulling us there.</td>
-    </tr>
-    <tr>
-      <td class="num">7</td>
-      <td><strong>The two-sided market trap.</strong> Drifting into "merchants pay for context" puts us in the data-broker graveyard.</td>
-      <td><span class="sev sev-m">Medium</span></td>
-      <td><span class="sev sev-x">Exist.</span></td>
-      <td>Hard rule for years one and two: the operator is the only payer. The temptation will recur. The rule won't bend.</td>
-    </tr>
-    <tr>
-      <td class="num">8</td>
-      <td><strong>Tool sprawl collapses.</strong> If one lab becomes good enough at everything, the multi-tool pattern dissolves and the layer is unneeded.</td>
-      <td><span class="sev sev-l">Low-Med</span></td>
-      <td><span class="sev sev-h">High</span></td>
-      <td>The labs are diverging by design, not converging. ChatGPT as personal assistant, Claude as projects, Gemini as Google-ecosystem context. Ref. 9. If the trend reverses, we have 18+ months of signal.</td>
-    </tr>
-    <tr>
-      <td class="num">9</td>
-      <td><strong>Standard-setting by giants.</strong> MCP and successors get steered by the labs in ways that remove our integration leverage.</td>
-      <td><span class="sev sev-l">Low</span></td>
-      <td><span class="sev sev-h">High</span></td>
-      <td>Stay close to the protocol communities. The product value sits on top of the protocol (UX, governance, admin), not in it. The protocol can shift; the product survives.</td>
+      <td><span class="sev sev-m">Med</span></td>
+      <td>Price for the search, not the month (a job-search pass), or expand to adjacent artifacts (cover letters, LinkedIn) to extend the active window. The B2B2C cohort channel sidesteps this entirely.</td>
     </tr>
   </table>
 
   <h2 data-num="10">Open questions</h2>
-  <p>The things this brief doesn't yet answer, and the next 30 days of work owes the next investor.</p>
   <ul class="q">
-    <li><strong>Persona durability.</strong> Is the operator a lasting early-adopter base, or a temporary niche that dissolves if one lab becomes good enough at everything?</li>
-    <li><strong>Product form.</strong> Local-first by default (matches sovereignty thesis, harder mobile and onboarding) or cloud-first with portability (easier adoption, weaker ownership pitch)? Is the v0 a Chrome extension, a desktop app, or a service?</li>
-    <li><strong>The bridge to enterprise.</strong> How early do we surface the first enterprise design partner? What does the smallest, cleanest "enterprise-ready" product surface actually look like?</li>
-    <li><strong>Distribution.</strong> Will the OSS skill pull operators in, or will we need a polished landing page to convert them? Which community is the highest-signal beachhead?</li>
-    <li><strong>Pricing.</strong> What is the operator's revealed willingness to pay above zero? Closer to Notion at $10 or Linear at $25?</li>
-    <li><strong>Scope discipline.</strong> When do we say no to orchestration? To merchant-pays? To enterprise before we've earned it?</li>
+    <li><strong>Is the score defensible?</strong> Can a score be built that genuinely correlates with callbacks, not just with a guess of ATS internals?</li>
+    <li><strong>Is tailoring quality a felt difference?</strong> In a blind test, do users prefer our per-JD resume over Rezi, Teal, or a free ChatGPT attempt, by a margin they would pay for?</li>
+    <li><strong>Pricing shape.</strong> Per-search pass, subscription, or B2B2C per-seat? Each fits a different retention reality.</li>
+    <li><strong>Where to start.</strong> Tech job seekers (GitHub ingestion is a real edge there) or a broader pool?</li>
+    <li><strong>Scope discipline.</strong> When to say no to becoming a general builder, and no to the employer-side flip.</li>
   </ul>
 
   <h2 data-num="11">The plan, in <em>three phases</em></h2>
 
   <div class="figure">
-    <div class="figure-cap">Figure 4 · 24-month plan</div>
+    <div class="figure-cap">Figure 4 - Phased plan</div>
     <div class="figure-frame">
-      <svg class="figure-svg" viewBox="0 0 860 360" role="img" aria-label="Crawl, walk, run plan over 24 months">
+      <svg class="figure-svg" viewBox="0 0 860 360" role="img" aria-label="Three phase plan">
         <defs>
-          <marker id="ph" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <marker id="phx" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
             <path d="M2 1L8 5L2 9" fill="none" stroke="#16140f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
           </marker>
         </defs>
 
         <rect x="40" y="40" width="240" height="280" rx="6" fill="#ece5d4" stroke="#16140f" stroke-width="1.5"/>
-        <text x="60" y="68" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#8a3420" font-weight="500">PHASE 01 · M0 to M3</text>
-        <text x="60" y="100" font-family="Fraunces,serif" font-weight="600" font-size="22" fill="#16140f">Crawl</text>
-        <text x="60" y="124" font-family="Newsreader,serif" font-style="italic" font-size="14" fill="#5c574a">Free open-source skill</text>
-
+        <text x="60" y="68" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#8a3420" font-weight="500">PHASE 01</text>
+        <text x="60" y="100" font-family="Fraunces,serif" font-weight="600" font-size="22" fill="#16140f">Prove the score</text>
+        <text x="60" y="124" font-family="Newsreader,serif" font-style="italic" font-size="14" fill="#5c574a">Free tailoring tool</text>
         <line x1="60" y1="140" x2="260" y2="140" stroke="#b8ad8e" stroke-width="0.5"/>
-
         <text x="60" y="162" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="1.5" fill="#5c574a">BUILD</text>
-        <text x="60" y="180" font-family="Newsreader,serif" font-size="13" fill="#16140f">Markdown protocol +</text>
-        <text x="60" y="196" font-family="Newsreader,serif" font-size="13" fill="#16140f">drop-in skill files</text>
-
+        <text x="60" y="180" font-family="Newsreader,serif" font-size="13" fill="#16140f">Paste history + JD,</text>
+        <text x="60" y="196" font-family="Newsreader,serif" font-size="13" fill="#16140f">get resume + score</text>
         <text x="60" y="222" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="1.5" fill="#3f4d2c">PROVES</text>
-        <text x="60" y="240" font-family="Newsreader,serif" font-size="13" fill="#16140f">Pain is top of mind.</text>
-        <text x="60" y="256" font-family="Newsreader,serif" font-size="13" fill="#16140f">Governance is the pull.</text>
-
+        <text x="60" y="240" font-family="Newsreader,serif" font-size="13" fill="#16140f">Tailoring beats the</text>
+        <text x="60" y="256" font-family="Newsreader,serif" font-size="13" fill="#16140f">free + incumbent options</text>
         <text x="60" y="282" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="1.5" fill="#8a3420">KILL IF</text>
-        <text x="60" y="300" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">under 500 installs in 90 days</text>
+        <text x="60" y="300" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">no preference in blind tests</text>
 
-        <line x1="290" y1="180" x2="310" y2="180" stroke="#16140f" stroke-width="1.5" marker-end="url(#ph)"/>
+        <line x1="290" y1="180" x2="310" y2="180" stroke="#16140f" stroke-width="1.5" marker-end="url(#phx)"/>
 
         <rect x="320" y="40" width="240" height="280" rx="6" fill="#ece5d4" stroke="#16140f" stroke-width="1.5"/>
-        <text x="340" y="68" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#8a3420" font-weight="500">PHASE 02 · M3 to M9</text>
-        <text x="340" y="100" font-family="Fraunces,serif" font-weight="600" font-size="22" fill="#16140f">Walk</text>
-        <text x="340" y="124" font-family="Newsreader,serif" font-style="italic" font-size="14" fill="#5c574a">Hosted product</text>
-
+        <text x="340" y="68" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#8a3420" font-weight="500">PHASE 02</text>
+        <text x="340" y="100" font-family="Fraunces,serif" font-weight="600" font-size="22" fill="#16140f">Monetize</text>
+        <text x="340" y="124" font-family="Newsreader,serif" font-style="italic" font-size="14" fill="#5c574a">Job-search pass</text>
         <line x1="340" y1="140" x2="540" y2="140" stroke="#b8ad8e" stroke-width="0.5"/>
-
         <text x="340" y="162" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="1.5" fill="#5c574a">BUILD</text>
-        <text x="340" y="180" font-family="Newsreader,serif" font-size="13" fill="#16140f">Desktop app, MCP</text>
-        <text x="340" y="196" font-family="Newsreader,serif" font-size="13" fill="#16140f">wiring, $15 to $25 a mo</text>
-
+        <text x="340" y="180" font-family="Newsreader,serif" font-size="13" fill="#16140f">Saved history, unlimited</text>
+        <text x="340" y="196" font-family="Newsreader,serif" font-size="13" fill="#16140f">per-JD resumes, paid</text>
         <text x="340" y="222" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="1.5" fill="#3f4d2c">PROVES</text>
-        <text x="340" y="240" font-family="Newsreader,serif" font-size="13" fill="#16140f">WTP and PMF in</text>
-        <text x="340" y="256" font-family="Newsreader,serif" font-size="13" fill="#16140f">operator persona</text>
-
+        <text x="340" y="240" font-family="Newsreader,serif" font-size="13" fill="#16140f">Job seekers pay for</text>
+        <text x="340" y="256" font-family="Newsreader,serif" font-size="13" fill="#16140f">the tailored version</text>
         <text x="340" y="282" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="1.5" fill="#8a3420">KILL IF</text>
-        <text x="340" y="300" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">under $10K MRR by M9</text>
+        <text x="340" y="300" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#5c574a">free converts under target</text>
 
-        <line x1="570" y1="180" x2="590" y2="180" stroke="#16140f" stroke-width="1.5" marker-end="url(#ph)"/>
+        <line x1="570" y1="180" x2="590" y2="180" stroke="#16140f" stroke-width="1.5" marker-end="url(#phx)"/>
 
         <rect x="600" y="40" width="220" height="280" rx="6" fill="#5d3a52" stroke="#3a2334" stroke-width="1.5"/>
-        <text x="620" y="68" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#e8d6e0" font-weight="500">PHASE 03 · M9 to M24</text>
-        <text x="620" y="100" font-family="Fraunces,serif" font-weight="600" font-size="22" fill="#f4efe4">Run</text>
-        <text x="620" y="124" font-family="Newsreader,serif" font-style="italic" font-size="14" fill="#f4efe4" opacity="0.9">Bridge to enterprise</text>
-
+        <text x="620" y="68" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#e8d6e0" font-weight="500">PHASE 03</text>
+        <text x="620" y="100" font-family="Fraunces,serif" font-weight="600" font-size="22" fill="#f4efe4">Cohort channel</text>
+        <text x="620" y="124" font-family="Newsreader,serif" font-style="italic" font-size="14" fill="#f4efe4" opacity="0.9">B2B2C per seat</text>
         <line x1="620" y1="140" x2="800" y2="140" stroke="#e8d6e0" stroke-width="0.5" opacity="0.5"/>
-
         <text x="620" y="162" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="1.5" fill="#e8d6e0">BUILD</text>
-        <text x="620" y="180" font-family="Newsreader,serif" font-size="13" fill="#f4efe4">Admin surface, audit</text>
-        <text x="620" y="196" font-family="Newsreader,serif" font-size="13" fill="#f4efe4">first enterprise pilot</text>
-
+        <text x="620" y="180" font-family="Newsreader,serif" font-size="13" fill="#f4efe4">Bootcamp, university,</text>
+        <text x="620" y="196" font-family="Newsreader,serif" font-size="13" fill="#f4efe4">outplacement deals</text>
         <text x="620" y="222" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="1.5" fill="#e8d6e0">PROVES</text>
-        <text x="620" y="240" font-family="Newsreader,serif" font-size="13" fill="#f4efe4">Governance has</text>
-        <text x="620" y="256" font-family="Newsreader,serif" font-size="13" fill="#f4efe4">enterprise pull</text>
-
+        <text x="620" y="240" font-family="Newsreader,serif" font-size="13" fill="#f4efe4">Recurring revenue</text>
+        <text x="620" y="256" font-family="Newsreader,serif" font-size="13" fill="#f4efe4">beyond one search</text>
         <text x="620" y="282" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="1.5" fill="#f5c4b3">TARGET</text>
-        <text x="620" y="300" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#f4efe4">first paid pilot + ARR &gt; $5M</text>
+        <text x="620" y="300" font-family="Newsreader,serif" font-style="italic" font-size="13" fill="#f4efe4">first cohort contracts</text>
       </svg>
     </div>
-    <p class="figure-note">Phase three is rendered in plum because it's a different product packaging, a different buyer, and a different price. Same primitives, repackaged. The transition is the moment the company moves from defensible-and-narrow to defensible-and-venture-scale.</p>
   </div>
 
-  <div class="callout">This is a two-stage company. We start by winning the operator. We earn the right to sell into enterprise. Both stages share the same product core, and the same primitive that makes phase one defensible, <em>governance</em>, is exactly what makes phase three big.</div>
+  <div class="callout">This is a crowded market, and that is stated plainly. The bet is not that resume building is new. It is that genuine per-job tailoring from a candidate's real history, with a score you can trust, is still done by hand at premium prices. Automate that one thing well and the wedge is real.</div>
 
   <div class="appendix-divider">
     <span class="ad-label">End of main brief</span>
     <div class="ad-title">Appendix</div>
-    <div class="ad-sub">Supporting evidence, competitive landscape, and references. The brief above stands on its own; the material below exists to back it.</div>
+    <div class="ad-sub">Competitive landscape and references. The brief above stands on its own; the material below backs it.</div>
   </div>
 
-  <div class="appendix-title">Appendix A · Competitive and adjacent products</div>
-  <p style="font-size:15px;color:var(--ink-soft);font-style:italic;margin-bottom:18px">A non-exhaustive scan of products the operator has tried, considered, or may compare us against. Verified against vendor sites and reputable secondary sources as of May 2026.</p>
+  <div class="appendix-title">Appendix A - Competitive and adjacent products</div>
+  <p style="font-size:15px;color:var(--ink-soft);font-style:italic;margin-bottom:18px">A sample of the field, reviewed May 2026. Non-exhaustive; the category is large.</p>
 
-  <h3 class="appendix-h">Direct adjacent · cross-AI memory tools for operators</h3>
+  <h3 class="appendix-h">ATS scorers and AI builders (the real competition)</h3>
   <table>
     <tr><th>Product</th><th>One line</th><th>Link</th></tr>
-    <tr><td>Anthropic Memory Import</td><td>Anthropic's one-time import of memory from ChatGPT or Gemini into Claude. Free, manual, not live.</td><td><a href="https://claude.com">claude.com</a></td></tr>
-    <tr><td>OpenMemory (by Mem0)</td><td>Free open-source Chrome extension that auto-injects memory across ChatGPT, Claude, Perplexity.</td><td><a href="https://mem0.ai">mem0.ai</a></td></tr>
-    <tr><td>MemoryPlugin</td><td>Paid ($9.99/mo) cross-AI memory browser extension covering around six AI platforms.</td><td><a href="https://www.memoryplugin.com">memoryplugin.com</a></td></tr>
-    <tr><td>Memory Store (YC P26)</td><td>YC-backed shared memory for teams and agents. Syncs from Slack, Granola, Fathom, Gmail, Claude, Codex via MCP. Cloud-hosted, team-first positioning, free individual tier. No per-agent governance or user-owned local storage.</td><td><a href="https://memory.store">memory.store</a></td></tr>
-    <tr><td>AI Context Flow (Plurality)</td><td>Universal memory browser extension and dashboard with MCP support.</td><td><a href="https://plurality.network">plurality.network</a></td></tr>
+    <tr><td>Rezi</td><td>Real-time ATS scoring with immediate feedback as you edit. Strong ATS focus.</td><td><a href="https://www.rezi.ai">rezi.ai</a></td></tr>
+    <tr><td>Teal</td><td>Resume builder plus job tracker, with per-job matching and keyword analysis.</td><td><a href="https://www.tealhq.com">tealhq.com</a></td></tr>
+    <tr><td>Resume Worded</td><td>Instant 0-100 diagnostic and line-by-line feedback, plus LinkedIn optimization.</td><td><a href="https://resumeworded.com">resumeworded.com</a></td></tr>
+    <tr><td>Upplai</td><td>Generous free tier with tailored resumes and high-volume ATS scoring.</td><td><a href="https://uppl.ai">uppl.ai</a></td></tr>
+    <tr><td>Huntr</td><td>AI resume builder with job-keyword matching and application tracking.</td><td><a href="https://huntr.co">huntr.co</a></td></tr>
   </table>
 
-  <h3 class="appendix-h">Developer and infrastructure memory · not our market, for context</h3>
+  <h3 class="appendix-h">Generic and template-first builders</h3>
   <table>
     <tr><th>Product</th><th>One line</th><th>Link</th></tr>
-    <tr><td>Mem0</td><td>Memory infrastructure for AI agents, sold to developers. $24M Seed and Series A, Oct 2025.</td><td><a href="https://mem0.ai">mem0.ai</a></td></tr>
-    <tr><td>Letta (formerly MemGPT)</td><td>OS-style tiered memory framework for agents. Open source plus managed offering.</td><td><a href="https://www.letta.com">letta.com</a></td></tr>
-    <tr><td>Zep</td><td>Temporal knowledge-graph memory for agent applications.</td><td><a href="https://www.getzep.com">getzep.com</a></td></tr>
-    <tr><td>Supermemory</td><td>Universal memory API for AI apps. $2.6M to $3M seed, founded by Dhravya Shah (ex-Cloudflare).</td><td><a href="https://supermemory.ai">supermemory.ai</a></td></tr>
+    <tr><td>Kickresume</td><td>Template-rich AI builder, broad consumer reach.</td><td><a href="https://www.kickresume.com">kickresume.com</a></td></tr>
+    <tr><td>Canva</td><td>Design-first resume templates, strong free tier.</td><td><a href="https://www.canva.com">canva.com</a></td></tr>
+    <tr><td>Indeed Resume</td><td>Basic free builder attached to the job board.</td><td><a href="https://www.indeed.com">indeed.com</a></td></tr>
   </table>
 
-  <h3 class="appendix-h">Adjacent · PKM tools operators already use</h3>
+  <h3 class="appendix-h">Human writers (the premium price anchor)</h3>
   <table>
-    <tr><th>Product</th><th>One line</th><th>Link</th></tr>
-    <tr><td>Obsidian</td><td>Local-first markdown note-taking app. The de facto memory substrate for many operators.</td><td><a href="https://obsidian.md">obsidian.md</a></td></tr>
-    <tr><td>Smart Connections</td><td>Obsidian community plugin providing semantic search and local indexing over a vault.</td><td><a href="https://smartconnections.app">smartconnections.app</a></td></tr>
-    <tr><td>Claudian</td><td>Open-source bridge for connecting Claude to an Obsidian vault.</td><td><a href="https://github.com/aaronsb/claudian">github.com/aaronsb/claudian</a></td></tr>
+    <tr><th>Channel</th><th>One line</th><th>Link</th></tr>
+    <tr><td>Upwork resume writers</td><td>Thousands of freelancers, ATS-focused, $100-400 per resume, top writers with 1,500-4,400+ resumes written.</td><td><a href="https://www.upwork.com/hire/resume-writers/">upwork.com/hire/resume-writers</a></td></tr>
+    <tr><td>Fiverr</td><td>Lower-cost human resume and LinkedIn optimization gigs.</td><td><a href="https://www.fiverr.com">fiverr.com</a></td></tr>
   </table>
 
-  <h3 class="appendix-h">Adjacent · workflow orchestrators, different market</h3>
-  <table>
-    <tr><th>Product</th><th>One line</th><th>Link</th></tr>
-    <tr><td>n8n</td><td>Open-source workflow automation. Widely used by operators to chain AI tools.</td><td><a href="https://n8n.io">n8n.io</a></td></tr>
-    <tr><td>Zapier</td><td>Mainstream workflow automation with AI-friendly integrations.</td><td><a href="https://zapier.com">zapier.com</a></td></tr>
-    <tr><td>Gumloop</td><td>AI-native workflow builder positioning between Zapier and code.</td><td><a href="https://www.gumloop.com">gumloop.com</a></td></tr>
-  </table>
-
-  <h3 class="appendix-h">Cautionary precedents · the consumer memory graveyard</h3>
-  <table>
-    <tr><th>Product</th><th>What it was</th><th>Outcome</th></tr>
-    <tr><td>Rewind AI then Limitless</td><td>Mac screen and audio capture and recall memory app, later an AI pendant.</td><td>Acquired by Meta Dec 2025. Rewind app sunsetted Dec 19, 2025.</td></tr>
-    <tr><td>Personal.ai</td><td>Consumer "personal AI with memory."</td><td>Pivoted from consumer to enterprise "AI teammates."</td></tr>
-    <tr><td>Digi.me</td><td>Personal data vault with consented business access.</td><td>Failed to reach escape velocity. Merged with Personal.com.</td></tr>
-    <tr><td>Datacoup, Meeco, Cozy Cloud</td><td>The 2012 to 2018 "own your data" personal-data-store cohort.</td><td>None reached scale.</td></tr>
-  </table>
-
-  <div class="appendix-title">Appendix B · Upwork demand evidence</div>
-  <p style="font-size:15px;color:var(--ink-soft);font-style:italic;margin-bottom:18px">Sample of Upwork job posts and freelancer-rate data backing section 4. The full set is much larger; this is illustrative. Searches: "n8n AI automation," "agentic workflow," "Claude automation freelancer," all on upwork.com between Feb and May 2026.</p>
-
-  <h3 class="appendix-h">Sample job posts (each linked, dated, with original budget)</h3>
-  <table>
-    <tr><th>Title</th><th>Posted</th><th>Budget</th><th>Link</th></tr>
-    <tr><td>AI Automation Expert &amp; Agentic Workflow Developer (n8n, Claude)</td><td>Apr 4, 2026</td><td>$25 fixed</td><td><a href="https://www.upwork.com/freelance-jobs/apply/Automation-Expert-Agentic-Workflow-Developer-n8n-Claude_~022040423112055391591/">upwork.com</a></td></tr>
-    <tr><td>n8n Workflow Automation Expert: Build Simple AI Automation</td><td>May 7, 2026</td><td>$5 fixed</td><td><a href="https://www.upwork.com/freelance-jobs/apply/n8n-Workflow-Automation-Expert-Needed-Build-Simple-Automation_~022052347537373219087/">upwork.com</a></td></tr>
-    <tr><td>n8n Automation Engineer: API Integrations &amp; Workflow Systems</td><td>Feb 11, 2026</td><td>$400 fixed</td><td><a href="https://www.upwork.com/freelance-jobs/apply/n8n-Automation-Engineer-API-Integrations-Workflow-Systems_~022021651455186346391/">upwork.com</a></td></tr>
-    <tr><td>AI Automation Workflow Development with n8n for Lead Gen + CRM</td><td>Apr 30, 2026</td><td>$5 fixed</td><td><a href="https://www.upwork.com/freelance-jobs/apply/Automation-Workflow-Development-with-n8n-for-Lead-Generation-and-CRM_~022049810091693040595/">upwork.com</a></td></tr>
-  </table>
-
-  <h3 class="appendix-h">Freelancer-rate landscape</h3>
-  <table>
-    <tr><th>Source</th><th>Signal</th><th>Link</th></tr>
-    <tr><td>Upwork n8n expert directory</td><td>Median freelancer rate of around $35/hour, range $20-$60/hour. Thousands of profiles listed under "n8n expert" with multi-tool AI stacks.</td><td><a href="https://www.upwork.com/hire/n8n-experts/">upwork.com/hire/n8n-experts</a></td></tr>
-    <tr><td>Upwork AI automation engineer directory</td><td>Profiles routinely list the operator's stack: n8n, Make, Zapier, Claude, ChatGPT, OpenAI, Airtable, Supabase. Freelancers describe themselves as people who "transform operational bottlenecks into scalable, automated systems."</td><td><a href="https://www.upwork.com/hire/ai-automation-engineers/">upwork.com/hire/ai-automation-engineers</a></td></tr>
-    <tr><td>Upwork Claude specialists directory</td><td>Claude-specific automation profiles listing identical stack pattern (Claude + n8n + LLM APIs + Supabase + Next.js). Confirms the multi-tool operator pattern is not n8n-only.</td><td><a href="https://www.upwork.com/hire/claude-specialists/">upwork.com/hire/claude-specialists</a></td></tr>
-  </table>
-
-  <h3 class="appendix-h">What this evidence proves and does not prove</h3>
-  <p style="font-size:15px;line-height:1.55;max-width:72ch;margin-bottom:14px"><strong>Proves:</strong> the operator pain is real and is being paid for, in cash, today. The operator-as-router pattern is the dominant working pattern for chaining AI tools. The tool combinations on Upwork match almost exactly the persona stack in section 3.</p>
-  <p style="font-size:15px;line-height:1.55;max-width:72ch;margin-bottom:14px"><strong>Does not prove:</strong> that operators would pay <em>us</em> at a SaaS price point. The crawl-phase OSS skill measures that directly. It also does not give a clean ARR conversion estimate; freelance spend is project-based and uneven, while SaaS pricing is recurring.</p>
-  <p style="font-size:15px;line-height:1.55;max-width:72ch;margin-bottom:14px"><strong>Implication for SOM:</strong> if a small percent of operators currently paying $35-100/hour for freelance stitching would instead pay $20/month for always-on infrastructure, the SOM math in section 5 stands up. The conversion ratio is the load-bearing assumption to validate in phase 1 of the plan.</p>
-
-  <div class="appendix-title">Appendix C · References</div>
-  <p style="font-size:15px;color:var(--ink-soft);font-style:italic;margin-bottom:18px">Verified May 2026. Where third-party stats are cited, the source is named. We have not independently audited their methodologies. Working estimates without third-party validation are flagged in line.</p>
+  <div class="appendix-title">Appendix B - References</div>
+  <p style="font-size:15px;color:var(--ink-soft);font-style:italic;margin-bottom:18px">Reviewed May 2026. Market figures should be sized with a dedicated market report before any external use; this example brief intentionally does not assert a precise dollar TAM without one.</p>
 
   <ol class="refs">
-    <li><strong>Mem0 funding.</strong> "Mem0 Raises $24M Series A to Build Memory Layer for AI Agents." PR Newswire, Oct 28, 2025. <a href="https://www.prnewswire.com/news-releases/mem0-raises-24m-series-a-to-build-memory-layer-for-ai-agents-302597157.html">prnewswire.com</a>. Confirmed by Mem0's own announcement at <a href="https://mem0.ai/series-a">mem0.ai/series-a</a>.</li>
-    <li><strong>Letta.</strong> <a href="https://www.letta.com">letta.com</a>. Felicis-backed, formerly MemGPT.</li>
-    <li><strong>Supermemory funding.</strong> "20-Year-Old Indian AI Founder Secures $3 Mn Backing from Google, Cloudflare Executives." Analytics India Magazine, Oct 2025. <a href="https://analyticsindiamag.com/ai-news-updates/20-year-old-indian-ai-founder-secures-2-6-mn-backing-from-google-cloudflare-executives/">analyticsindiamag.com</a>. $2.6M seed led by Susa Ventures, Browder Capital, SF1.vc.</li>
-    <li><strong>Operator AI spend.</strong> Bottom-up estimate from public per-tool pricing. Claude Pro $20, ChatGPT Plus $20, Gemini Advanced about $20, plus one or more specialized tools. <em>A working estimate, to be tightened in validation interviews.</em></li>
-    <li><strong>Agentic memory market size.</strong> Mordor Intelligence, "Agentic AI Orchestration And Memory Systems Market." <a href="https://www.mordorintelligence.com/industry-reports/agentic-artificial-intelligence-orchestration-and-memory-systems-market">mordorintelligence.com</a>. $6.27B (2025) to $28.45B (2030), 35.32% CAGR.</li>
-    <li><strong>Obsidian user base.</strong> Publicly cited estimate of around 1.5M active users with about 22% YoY growth, drawn from PKM community sources. <em>Approximate.</em></li>
-    <li><strong>AI software market.</strong> ABI Research, "Artificial Intelligence Software Market Size: 2024 to 2030." <a href="https://www.abiresearch.com/news-resources/chart-data/report-artificial-intelligence-market-size-global">abiresearch.com</a>. Cited only as a category-ceiling reference.</li>
-    <li><strong>Anthropic memory import launch.</strong> Independent coverage of free cross-AI memory import availability to all Claude users, March 2026.</li>
-    <li><strong>Lab memory divergence.</strong> Comparative analysis of ChatGPT, Claude, and Gemini memory architectures, May 2026. Documents that the three are diverging by design rather than converging.</li>
-    <li><strong>Rewind and Limitless acquisition.</strong> "Rewind Mac app shutting down following Meta acquisition." 9to5Mac, Dec 5, 2025. <a href="https://9to5mac.com/2025/12/05/rewind-limitless-meta-acquisition/">9to5mac.com</a>. Confirmed shutdown date Dec 19, 2025.</li>
-    <li><strong>Upwork n8n freelancer rates.</strong> Upwork n8n expert directory, May 2026. <a href="https://www.upwork.com/hire/n8n-experts/">upwork.com/hire/n8n-experts</a>. Median rate around $35/hour, range $20-$60/hour. Confirmed via the directory's public-facing rate guidance.</li>
-    <li><strong>Upwork AI workflow automation job posts.</strong> Sample of active job posts citing n8n, Claude, OpenAI, multi-tool integration. Specific jobs linked in Appendix B. Searches performed on upwork.com in May 2026 using terms "n8n AI automation," "agentic workflow," "Claude automation."</li>
-    <li><strong>Memory Store.</strong> Company site at <a href="https://memory.store">memory.store</a>, "One shared memory for your teammates, and agents." YC P26 batch, Launch YC page confirms "shared memory for your company, people and agents." MCP-native, integrates with Claude, ChatGPT, Cursor, Slack, Raycast, Linear, Granola, Fathom, OpenCode. Team-first positioning with a free individual tier. Reviewed May 2026.</li>
+    <li><strong>AI resume builder landscape 2026.</strong> "The 10 Best AI Resume Builders in 2026: Tested, Ranked, and ATS-Proof." The Human Capital Hub. Documents 0-100 scoring, line-by-line feedback, and LinkedIn optimization as standard features. <a href="https://www.thehumancapitalhub.com/articles/the-10-best-ai-resume-builders-in-2026-tested-ranked-and-ats-proof">thehumancapitalhub.com</a></li>
+    <li><strong>ATS optimization context.</strong> "AI Resume Builders in 2026: Create ATS-Friendly Resumes." Kaashiv Infotech, April 2026. On ATS prevalence and the cost of non-optimized resumes. <a href="https://www.kaashivinfotech.com/blog/ats-ai-resume-builders-in-2026/">kaashivinfotech.com</a></li>
+    <li><strong>Builder comparison and pricing.</strong> "15 Best Resume Builders of 2026: Ranked for ATS and AI Features." Upplai, Feb 2026. On free tiers, ATS scoring limits, and pricing. <a href="https://uppl.ai/best-resume-builders/">uppl.ai/best-resume-builders</a></li>
+    <li><strong>Freelance demand and pricing.</strong> Upwork resume-writer directory, May 2026. Top writers advertise 1,500 to 4,400+ resumes written, ATS framing, and per-role tailoring at premium prices. <a href="https://www.upwork.com/hire/resume-writers/">upwork.com/hire/resume-writers</a></li>
+    <li><strong>AI plus human pattern.</strong> "The Best AI Resume Writers of 2026 (and How To Use Them)." Upwork resources. On combining AI drafts with freelance polish, and the ATS-keyword workflow. <a href="https://www.upwork.com/resources/ai-tools-resume">upwork.com/resources/ai-tools-resume</a></li>
+    <li><strong>Sameness penalty.</strong> Industry commentary, 2026, on AI-generated resumes reading identically and recruiters flagging hollow tone. Captured in The Human Capital Hub review above.</li>
   </ol>
 
   <footer>
-    <span>The context layer · v2</span>
-    <span>VC brief · 2026</span>
+    <span>Tailored resume builder - example brief</span>
+    <span>Built by the startup-thesis-builder skill</span>
     <span>Print to PDF for offline distribution</span>
   </footer>
 </div>

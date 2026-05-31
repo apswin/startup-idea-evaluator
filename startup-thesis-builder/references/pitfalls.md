@@ -154,6 +154,6 @@ These are pattern-matched failures. When stress-testing an idea in phase 2, scan
 
 If they're sync-first and you're governance-first, they've proven demand and handed you a foil to position against. If they're attacking your exact wedge with your exact primitive, that's serious and you need a sharper differentiator or a new wedge.
 
-**Example:** Memory Store (YC P26) launched cross-tool memory in 2026. Cloud-hosted, team-first, broad read access, no per-agent governance. For a governance-first, user-owned thesis this validated the category and clarified the negation ("we are not a cloud sync product"), while revealing a gap they left open: small teams that need governance the sync products don't provide.
+**Example:** Imagine you're building a governance-first, user-owned memory product, and a well-funded YC startup launches a cloud-hosted, team-first memory product with broad read access and no per-agent governance. That validates the category and hands you a clean negation ("we are not a cloud sync product"), while revealing a gap they left open: users who need governance the sync products don't provide. The move is to position against them, not to panic.
 
 **What to do:** Don't panic. Run the two questions. Then update three things in the doc: the competitive landscape (place them in their actual slot), the "what we are not" negation (name them), and risk #1 (name them as a near-term funded competitor, mitigation being your differentiated position). Treat their funding as a why-now signal, evidence the market is real.

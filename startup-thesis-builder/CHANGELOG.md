@@ -2,17 +2,28 @@
 
 Track changes to this skill here. Re-zip and re-upload to Claude.ai after each meaningful change.
 
+## v1.3: May 2026
+
+### What changed
+- Swapped the worked example to a public, neutral one: a tailored resume builder. The previous example was a private idea and was removed from the repo
+- Added guidance to SKILL.md distinguishing the banned rhetorical "honest" tic from legitimate product-attribute uses ("an honest score")
+- Updated README and GitHub Pages to feature the resume-builder example as the public live demo
+
+### Why
+- The previous example was a real idea the owner wants to keep private. A public repo example should be shareable. The resume builder is instantly understandable and demonstrates the skill on a deliberately crowded market, which shows off the competitive analysis better than an open-field idea would
+- Decoupling the public skill from the owner's private thesis is the right structure: the skill is the shareable asset, specific ideas are not
+
 ## v1.2: May 2026
 
 ### What changed
 - Added a new pitfall pattern, "A funded competitor enters: validate-but-not-occupy," to references/pitfalls.md
-- Promoted the Governor concept in the example strategy doc: the product architecture now centers on a Governor (edge model, rule-based + ML) that projects scoped memory slices per agent, rather than a flat three-layer diagram
-- Updated the example's competitive landscape to put funded sync products (Memory Store, YC P26) in the broad-access-sync quadrant, distinct from our governance-first slot
+- Sharpened how the example strategy doc presents product architecture: centered on the single defensible primitive rather than a flat list of equal layers
+- Updated the example's competitive landscape to place a newly-funded competitor in its real quadrant, distinct from the example's own slot
 - Sharpened the negation list and risk #1 in the example to name the funded competitor directly
 
 ### Why
-- A real funded competitor (Memory Store) launched into the cross-tool memory space. Working through how to respond produced a reusable pattern worth encoding: a funded entrant usually validates the market and occupies one slice, so the move is to position against them, not to panic
-- The architecture conversation with a collaborator sharpened the product story: the Governor is the defensible centerpiece, not one of three equal layers. The skill's example now reflects that
+- A real funded competitor launched into the example's space mid-exploration. Working through the response produced a reusable pattern worth encoding: a funded entrant usually validates the market and occupies one slice, so the move is to position against them, not to panic
+- An architecture conversation sharpened the product story: the defensible centerpiece matters more than an even list of layers. The skill's example now reflects that
 
 ## v1.1: May 2026
 
@@ -33,7 +44,7 @@ Track changes to this skill here. Re-zip and re-upload to Claude.ai after each m
 
 ## v1.0: May 2026
 
-Initial version. Distilled from a long working session on the "Context Layer" startup idea.
+Initial version. Distilled from a long working session building this skill on a real idea.
 
 Includes:
 - Four-phase flow: persona research → stress-test → sharpen wedge → produce docs
@@ -42,7 +53,7 @@ Includes:
 - Pitfalls reference covering: merchant-pays trap, platform absorption, PIMS graveyard, lifestyle business ceiling, two-sided market trap, "be the protocol" trap, consumer hardware graveyard
 - Risk framework with severity pills (High / Medium / Low / Existential) and kill criteria
 - Design system (Fraunces + Newsreader + JetBrains Mono, rust/moss/plum/gold palette, offset-hard-shadow aesthetic)
-- Worked example: the Context Layer thesis as both strategy doc and pitch deck
+- Worked example: a complete thesis as both strategy doc and pitch deck
 
 ---
 

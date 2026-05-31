@@ -9,7 +9,7 @@
   inserts the link automatically. An image of the output is the single biggest thing
   that earns stars. Lead with it.
 -->
-![Example output: the Context Layer strategy doc](docs/example-screenshot.png)
+![Example output: a tailored resume builder strategy doc](docs/example-screenshot.png)
 
 > Live example: **[view the full strategy doc here](https://apswin.github.io/startup-idea-evaluator/)** (enable GitHub Pages first; see setup below)
 
@@ -61,7 +61,7 @@ startup-thesis-builder/
 
 ## A worked example
 
-This skill was built while stress-testing a real idea: a horizontal context layer for the multi-tool AI operator. The full strategy doc and pitch deck it produced are in `startup-thesis-builder/examples/`. Open them in a browser to see the bar.
+The example in this repo is a strategy doc for a tailored resume builder, the kind of thing this skill produces from a one-line idea. It is in `startup-thesis-builder/examples/` and served live via GitHub Pages. Open it to see the bar.
 
 ## License
 

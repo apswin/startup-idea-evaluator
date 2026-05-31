@@ -22,8 +22,8 @@ startup-thesis-builder/
 │   └── pitch-deck-template.html    ← scrollable pitch template
 └── examples/
     ├── persona-output.md
-    ├── strategy-doc-context-layer.html  ← a real worked example
-    └── pitch-deck-context-layer.html
+    ├── strategy-doc-resume-builder.html  (a real worked example)
+    └── (pitch deck template in templates/)
 ```
 
 ## How to install on Claude.ai
@@ -61,4 +61,4 @@ Whenever you make a change, add a line to `CHANGELOG.md`. Re-zip the folder and 
 
 ## Author
 
-You. Built collaboratively with Claude in a long conversation about the "Context Layer" idea in May 2026.
+You. Built collaboratively with Claude, May 2026.

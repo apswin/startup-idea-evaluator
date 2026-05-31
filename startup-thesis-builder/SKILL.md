@@ -166,7 +166,10 @@ The user maintains this skill. When asked to update it, edit the relevant file a
 ## Examples to learn from
 
 - `examples/persona-output.md`, what good persona research looks like
-- `examples/strategy-doc-context-layer.html`, a complete VC brief on the "Context Layer" idea, produced by an earlier run of this skill
-- `examples/pitch-deck-context-layer.html`, the matching scrollable narrative
+- `examples/strategy-doc-resume-builder.html`, a complete VC brief on a tailored resume builder, produced by a run of this skill. Note how it handles a crowded market: it does not pretend the category is empty, it finds the narrow defensible wedge (per-job tailoring quality and an honest score) and is direct about the incumbents.
 
 Read these first when invoked. They show the bar.
+
+## A note on the word "honest"
+
+The style rules ban "honest" and "honestly" as a rhetorical tic (performing honesty: "to be honest," "an honest read," "let's be honest"). They do NOT ban the word when it names a genuine product attribute or quality. "An honest score" (a score that is truthful about a resume's real match) is a legitimate product description, like "an accurate score." Distinguish the rhetorical performance from the real attribute. Cut the former, keep the latter.
